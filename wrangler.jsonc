@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers – objavljuje statički build iz foldera dist
+  "name": "mealprepebook",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
