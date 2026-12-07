@@ -1,0 +1,79 @@
+export const JEDINICE = [
+  'g', 'kg', 'ml', 'l', 'kom', 'kašika', 'kašičica', 'čen', 'veza', 'prstohvat', 'po ukusu',
+] as const;
+export type Jedinica = (typeof JEDINICE)[number];
+
+export const ODELJCI = ['meso', 'povrce', 'mlecno', 'testenine', 'konzerve', 'zacini', 'ostalo'] as const;
+export type Odeljak = (typeof ODELJCI)[number];
+
+export const NAZIVI_ODELJAKA: Record<Odeljak, string> = {
+  meso: 'Meso',
+  povrce: 'Povrće i voće',
+  mlecno: 'Mlečno',
+  testenine: 'Testenine i žitarice',
+  konzerve: 'Konzerve i sosovi',
+  zacini: 'Začini',
+  ostalo: 'Ostalo',
+};
+
+export const KATEGORIJE = ['Piletina', 'Mleveno meso', 'Svinjetina', 'Salate', 'Ostalo'] as const;
+export type Kategorija = (typeof KATEGORIJE)[number];
+
+export const OZNAKA_STAKLO = 'Za poneti u staklenoj činiji';
+export const OZNAKA_CUVA = 'Čuva se 3+ dana';
+export const OZNAKA_ZAMRZAVA = 'Može da se zamrzne';
+
+export const OZNAKE = [
+  'Piletina', 'Mleveno meso', 'Svinjetina', 'Pirinač', 'Testenina',
+  OZNAKA_STAKLO, OZNAKA_CUVA, OZNAKA_ZAMRZAVA,
+] as const;
+
+export type Sastojak = { n: string; q: number | null; u: Jedinica; k: Odeljak };
+
+export type Recept = {
+  id: string;
+  naziv: string;
+  kategorija: Kategorija;
+  tags: string[];
+  porcije: number;
+  vreme: number;
+  dana: number;
+  sastojci: Sastojak[];
+  koraci: string[];
+  pakZajedno: string;
+  pakOdvojeno: string;
+  podgrevanje: string;
+  fazaStart: string;
+  fazaDok: string;
+  napomena: string;
+};
+
+export type DanKuvanja = 'ned' | 'uto' | 'cet' | 'sub';
+export type Obrok = 'rucak' | 'vecera';
+
+export type Slot = { receptId: string | null; nosim: boolean };
+export type PlanDana = { rucak: Slot; vecera: Slot };
+export type Plan = Record<DanKuvanja, PlanDana>;
+
+export type Podesavanja = {
+  porcijaPoObroku: number;
+  cinijaPoDanu: number;
+  planirajVeceru: boolean;
+};
+
+export type RucnaStavka = { id: string; tekst: string; k: Odeljak };
+
+export type StanjeSpiska = {
+  kupljeno: string[];
+  sakriveno: string[];
+  rucne: RucnaStavka[];
+};
+
+export type Stanje = {
+  verzija: number;
+  recepti: Recept[];
+  plan: Plan;
+  podesavanja: Podesavanja;
+  frizider: string[];
+  spisak: StanjeSpiska;
+};
