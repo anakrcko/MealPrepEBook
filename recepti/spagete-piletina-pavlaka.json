@@ -1,0 +1,92 @@
+{
+  "naziv": "Špagete sa piletinom i pavlakom",
+  "kategorija": "Piletina",
+  "tags": [
+    "Piletina",
+    "Testenina",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 30,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "pileći file",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "špagete",
+      "q": 400,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "pavlaka za kuvanje",
+      "q": 400,
+      "u": "ml",
+      "k": "mlecno"
+    },
+    {
+      "n": "pečurke",
+      "q": 250,
+      "u": "g",
+      "k": "povrce"
+    },
+    {
+      "n": "beli luk",
+      "q": 2,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "parmezan",
+      "q": 50,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "peršun",
+      "q": 1,
+      "u": "veza",
+      "k": "povrce"
+    },
+    {
+      "n": "ulje",
+      "q": 2,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    },
+    {
+      "n": "biber",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Stavi vodu za špagete i skuvaj ih al dente.",
+    "Piletinu iseci na trakice i propri na ulju 6–7 minuta.",
+    "Dodaj pečurke isečene na listiće i beli luk i prži još 5 minuta.",
+    "Sipaj pavlaku, dodaj parmezan, posoli, pobiberi i kuvaj 3 minuta.",
+    "Umešaj špagete i pospi seckanim peršunom."
+  ],
+  "pakZajedno": "Sve izmešano u činiji.",
+  "pakOdvojeno": "",
+  "podgrevanje": "Mikrotalasna 2 min uz 1–2 kašike mleka ili vode, da sos ne bude suv.",
+  "fazaStart": "Stavi vodu za špagete",
+  "fazaDok": "propri piletinu i pečurke i napravi sos",
+  "napomena": ""
+}

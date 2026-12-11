@@ -1,0 +1,32 @@
+{
+  "naziv": "Integralni sendvič sa piletinom",
+  "kategorija": "Piletina",
+  "tags": ["Piletina", "Za poneti u staklenoj činiji"],
+  "obroci": ["dorucak", "vecera"],
+  "porcije": 4,
+  "vreme": 25,
+  "dana": 2,
+  "sastojci": [
+    { "n": "integralni hleb", "q": 8, "u": "kom", "k": "testenine" },
+    { "n": "pileći file", "q": 300, "u": "g", "k": "meso" },
+    { "n": "sir za mazanje", "q": 100, "u": "g", "k": "mlecno" },
+    { "n": "zelena salata", "q": 1, "u": "kom", "k": "povrce" },
+    { "n": "paradajz", "q": 2, "u": "kom", "k": "povrce" },
+    { "n": "krastavac", "q": 1, "u": "kom", "k": "povrce" },
+    { "n": "slatka paprika", "q": 1, "u": "kašičica", "k": "zacini" },
+    { "n": "ulje", "q": 1, "u": "kašika", "k": "ostalo" },
+    { "n": "so", "q": null, "u": "po ukusu", "k": "zacini" }
+  ],
+  "koraci": [
+    "Piletinu posoli, pospi slatkom paprikom i ispeci na grill tiganju, 5–6 minuta sa svake strane.",
+    "Ohladi je pa iseci na tanke listiće.",
+    "Kriške hleba namaži sirom za mazanje.",
+    "Složi salatu, piletinu i krastavac i poklopi drugom kriškom."
+  ],
+  "pakZajedno": "Sendvič umotan u papir za pečenje.",
+  "pakOdvojeno": "Paradajz posebno, dodaje se pred jelo da hleb ne omekša.",
+  "podgrevanje": "Ne podgreva se. Može kratko u toster ako voliš toplo.",
+  "fazaStart": "Ispeci piletinu na grill tiganju",
+  "fazaDok": "operi i iseci povrće i namaži hleb",
+  "napomena": ""
+}

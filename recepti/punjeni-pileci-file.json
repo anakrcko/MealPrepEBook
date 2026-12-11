@@ -1,0 +1,86 @@
+{
+  "naziv": "Punjeni pileći file",
+  "kategorija": "Piletina",
+  "tags": [
+    "Piletina",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 50,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "pileći file",
+      "q": 700,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "šunka",
+      "q": 100,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "kačkavalj",
+      "q": 120,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "krompir",
+      "q": 800,
+      "u": "g",
+      "k": "povrce"
+    },
+    {
+      "n": "tikvica",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "slatka paprika",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "origano",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "ulje",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Uključi rernu na 200 °C. Krompir iseci na kriške, posoli, prelij uljem i stavi da se peče 15 minuta.",
+    "Svaki file zaseci po dužini kao džep.",
+    "Napuni šunkom i kačkavaljem i zatvori čačkalicom.",
+    "Spolja posoli i pospi slatkom paprikom i origanom.",
+    "Dodaj file i tikvicu isečenu na kolutove u pleh uz krompir i peci još 25 minuta."
+  ],
+  "pakZajedno": "File isečen na pola, uz krompir i tikvice.",
+  "pakOdvojeno": "Kisela pavlaka ili jogurt kao sos, posebno.",
+  "podgrevanje": "Rerna 180 °C 10 min (ostaje sočniji) ili mikrotalasna 2–3 min.",
+  "fazaStart": "Stavi krompir u rernu",
+  "fazaDok": "napuni file i iseci tikvicu",
+  "napomena": ""
+}

@@ -1,0 +1,99 @@
+{
+  "naziv": "Gulaš sa testeninom",
+  "kategorija": "Svinjetina",
+  "tags": [
+    "Svinjetina",
+    "Testenina",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 100,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "svinjski vrat",
+      "q": 700,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "crni luk",
+      "q": 3,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "šargarepa",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "paprika",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "paradajz pire",
+      "q": 200,
+      "u": "ml",
+      "k": "konzerve"
+    },
+    {
+      "n": "slatka paprika",
+      "q": 1,
+      "u": "kašika",
+      "k": "zacini"
+    },
+    {
+      "n": "lovorov list",
+      "q": 2,
+      "u": "kom",
+      "k": "zacini"
+    },
+    {
+      "n": "brašno",
+      "q": 1,
+      "u": "kašika",
+      "k": "testenine"
+    },
+    {
+      "n": "testenina (fusili)",
+      "q": 400,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "ulje",
+      "q": 4,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Luk iseci sitno i dinstaj na ulju 10 minuta, da omekša.",
+    "Dodaj meso isečeno na kocke i propri ga.",
+    "Dodaj slatku papriku, brašno, rendanu šargarepu, seckanu papriku i paradajz pire.",
+    "Nalij sa 700 ml vode, dodaj lovor i so i kuvaj poklopljeno 70–80 minuta, dok meso ne omekša.",
+    "Testeninu skuvaj al dente pred kraj."
+  ],
+  "pakZajedno": "Testenina i gulaš preko nje.",
+  "pakOdvojeno": "Ako se zamrzava, zamrzni samo gulaš, a testeninu skuvaj svežu.",
+  "podgrevanje": "Mikrotalasna 3 min, poklopljeno.",
+  "fazaStart": "Stavi gulaš da se krčka",
+  "fazaDok": "skuvaj testeninu",
+  "napomena": ""
+}

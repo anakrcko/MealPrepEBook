@@ -1,0 +1,92 @@
+{
+  "naziv": "Svinjske šnicle iz rerne sa povrćem",
+  "kategorija": "Svinjetina",
+  "tags": [
+    "Svinjetina",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 60,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "svinjske šnicle",
+      "q": 700,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "krompir",
+      "q": 800,
+      "u": "g",
+      "k": "povrce"
+    },
+    {
+      "n": "šargarepa",
+      "q": 2,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "paprika",
+      "q": 2,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "tikvica",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "slatka paprika",
+      "q": 2,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "vegeta",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "ulje",
+      "q": 4,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Uključi rernu na 200 °C.",
+    "Povrće iseci na krupnije komade, posoli i začini vegetom, pa prelij uljem i promešaj u plehu.",
+    "Šnicle posoli i natrljaj slatkom paprikom i uljem, pa ih poređaj preko povrća.",
+    "Pokrij folijom i peci 30 minuta.",
+    "Skini foliju, okreni šnicle i peci još 20 minuta."
+  ],
+  "pakZajedno": "Šnicla i povrće zajedno.",
+  "pakOdvojeno": "Ajvar ili senf posebno.",
+  "podgrevanje": "Mikrotalasna 2–3 min ili rerna 180 °C 10 min.",
+  "fazaStart": "Uključi rernu i složi pleh sa povrćem i šniclama",
+  "fazaDok": "napravi salatu i operi sudove",
+  "napomena": ""
+}

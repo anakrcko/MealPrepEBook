@@ -1,0 +1,92 @@
+{
+  "naziv": "Rižoto sa piletinom",
+  "kategorija": "Piletina",
+  "tags": [
+    "Piletina",
+    "Pirinač",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 40,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "pileći file",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pirinač",
+      "q": 300,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "šargarepa",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "grašak",
+      "q": 150,
+      "u": "g",
+      "k": "povrce"
+    },
+    {
+      "n": "paprika",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "supa kocka",
+      "q": 1,
+      "u": "kom",
+      "k": "zacini"
+    },
+    {
+      "n": "parmezan",
+      "q": 40,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "ulje",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Napravi 1 l supe od kocke i drži je toplom.",
+    "Piletinu iseci na kockice i propri na ulju, pa dodaj luk, šargarepu i papriku i dinstaj 5 minuta.",
+    "Dodaj pirinač i prži ga 2 minuta, dok ne postane staklast.",
+    "Dolivaj supu postepeno, kutlaču po kutlaču, uz mešanje, oko 18 minuta.",
+    "U poslednjih 5 minuta dodaj grašak, a na kraju umešaj parmezan."
+  ],
+  "pakZajedno": "Sve zajedno.",
+  "pakOdvojeno": "",
+  "podgrevanje": "Mikrotalasna 2 min uz 2 kašike vode. Rižoto se zgusne posle hlađenja.",
+  "fazaStart": "Stavi supu da se greje",
+  "fazaDok": "propri piletinu i povrće i počni da dolivaš supu",
+  "napomena": ""
+}

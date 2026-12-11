@@ -1,0 +1,86 @@
+{
+  "naziv": "Pileći batak iz rerne sa krompirom",
+  "kategorija": "Piletina",
+  "tags": [
+    "Piletina",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 70,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "pileći batak",
+      "q": 1.2,
+      "u": "kg",
+      "k": "meso"
+    },
+    {
+      "n": "krompir",
+      "q": 1,
+      "u": "kg",
+      "k": "povrce"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "beli luk",
+      "q": 4,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "slatka paprika",
+      "q": 2,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "ruzmarin",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "ulje",
+      "q": 4,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    },
+    {
+      "n": "biber",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Uključi rernu na 200 °C.",
+    "Krompir oljušti i iseci na kriške, a crni luk na četvrtine.",
+    "Bataka natrljaj uljem, solju, biberom, slatkom paprikom i zgnječenim belim lukom.",
+    "Krompir i luk poređaj u pleh, posoli, pospi ruzmarinom i prelij uljem. Bataka stavi preko.",
+    "Peci poklopljeno folijom 30 minuta, pa bez folije još 30–35 minuta, dok koža ne porumeni."
+  ],
+  "pakZajedno": "Batak i krompir zajedno u činiji.",
+  "pakOdvojeno": "Salata ili kiseli krastavci u posebnoj kutijici.",
+  "podgrevanje": "Rerna 180 °C 10–15 min ili mikrotalasna 3 min.",
+  "fazaStart": "Uključi rernu i stavi pleh sa batacima i krompirom",
+  "fazaDok": "napravi salatu i pripremi činije",
+  "napomena": ""
+}

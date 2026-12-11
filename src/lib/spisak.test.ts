@@ -52,6 +52,7 @@ describe('sabiranje spiska', () => {
       porcijaPoObroku: 4,
       cinijaPoDanu: 2,
       planirajVeceru: false,
+      planirajDorucak: false,
     });
     expect(formatStavke(st.find((s) => s.naziv === 'Pileći file')!)).toBe('1,8 kg');
   });

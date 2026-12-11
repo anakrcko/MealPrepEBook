@@ -1,0 +1,117 @@
+{
+  "naziv": "Ćufte u paradajz sosu sa pireom",
+  "kategorija": "Mleveno meso",
+  "tags": [
+    "Mleveno meso",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 60,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "mleveno meso",
+      "q": 600,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "jaja",
+      "q": 1,
+      "u": "kom",
+      "k": "mlecno"
+    },
+    {
+      "n": "prezle",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "beli luk",
+      "q": 2,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "paradajz pire",
+      "q": 500,
+      "u": "ml",
+      "k": "konzerve"
+    },
+    {
+      "n": "brašno",
+      "q": 1,
+      "u": "kašika",
+      "k": "testenine"
+    },
+    {
+      "n": "šećer",
+      "q": 1,
+      "u": "kašičica",
+      "k": "ostalo"
+    },
+    {
+      "n": "krompir",
+      "q": 1,
+      "u": "kg",
+      "k": "povrce"
+    },
+    {
+      "n": "mleko",
+      "q": 150,
+      "u": "ml",
+      "k": "mlecno"
+    },
+    {
+      "n": "puter",
+      "q": 40,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "peršun",
+      "q": 1,
+      "u": "veza",
+      "k": "povrce"
+    },
+    {
+      "n": "ulje",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Krompir oljušti, iseci i skuvaj u posoljenoj vodi, oko 20 minuta.",
+    "Meso izmešaj sa jajetom, prezlama, rendanim crnim lukom, belim lukom, peršunom i solju. Oblikuj ćufte.",
+    "Ćufte propri na ulju sa svih strana i izvadi ih.",
+    "Na istoj masnoći propri brašno 1 minut, pa dodaj paradajz pire, 200 ml vode i šećer.",
+    "Vrati ćufte u sos i kuvaj poklopljeno 25 minuta.",
+    "Krompir ocedi i izgnječi sa toplim mlekom i puterom."
+  ],
+  "pakZajedno": "Pire sa jedne strane, ćufte sa sosom sa druge.",
+  "pakOdvojeno": "",
+  "podgrevanje": "Mikrotalasna 3 min, poklopljeno. Pire promešaj na pola.",
+  "fazaStart": "Stavi krompir da se kuva za pire",
+  "fazaDok": "oblikuj i propri ćufte, pa ih ostavi da se krčkaju u sosu",
+  "napomena": ""
+}

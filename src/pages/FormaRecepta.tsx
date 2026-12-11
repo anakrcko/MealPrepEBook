@@ -8,9 +8,10 @@ import { formatBroj, parsirajBroj } from '../lib/kolicine';
 import { normalizuj, napraviId } from '../lib/tekst';
 import { izvezi } from '../lib/uvozIzvoz';
 import {
-  JEDINICE, KATEGORIJE, NAZIVI_ODELJAKA, ODELJCI, OZNAKE,
-  type Jedinica, type Kategorija, type Odeljak, type Recept,
+  JEDINICE, KATEGORIJE, NAZIVI_OBROKA, NAZIVI_ODELJAKA, ODELJCI, OZNAKE, SVI_OBROCI,
+  type Jedinica, type Kategorija, type Obrok, type Odeljak, type Recept,
 } from '../lib/tipovi';
+import { obrociRecepta } from '../lib/plan';
 
 type RedSastojka = { kljuc: number; n: string; q: string; u: Jedinica; k: Odeljak };
 
@@ -27,6 +28,7 @@ export function FormaRecepta() {
   const [naziv, setNaziv] = useState(postojeci?.naziv ?? '');
   const [kategorija, setKategorija] = useState<Kategorija>(postojeci?.kategorija ?? 'Piletina');
   const [tags, setTags] = useState<string[]>(postojeci?.tags ?? []);
+  const [obroci, setObroci] = useState<Obrok[]>(postojeci ? obrociRecepta(postojeci) : ['rucak', 'vecera']);
   const [novaOznaka, setNovaOznaka] = useState('');
   const [porcije, setPorcije] = useState(String(postojeci?.porcije ?? 4));
   const [vreme, setVreme] = useState(String(postojeci?.vreme ?? 30));
@@ -86,6 +88,7 @@ export function FormaRecepta() {
     const v = parsirajBroj(vreme);
     const d = parsirajBroj(dana);
     if (!naziv.trim()) g.push('Upiši naziv recepta.');
+    if (obroci.length === 0) g.push('Izaberi bar jedan obrok (doručak, ručak ili večera).');
     if (p === null || p <= 0) g.push('Broj porcija mora biti veći od 0.');
     if (v === null || v < 0) g.push('Vreme pripreme mora biti broj minuta.');
     if (d === null || d < 0) g.push('Broj dana u frižideru mora biti broj.');
@@ -107,6 +110,7 @@ export function FormaRecepta() {
       naziv: naziv.trim(),
       kategorija,
       tags,
+      obroci: SVI_OBROCI.filter((o) => obroci.includes(o)),
       porcije: p!,
       vreme: v!,
       dana: d!,
@@ -123,6 +127,7 @@ export function FormaRecepta() {
       fazaStart: fazaStart.trim(),
       fazaDok: fazaDok.trim(),
       napomena: napomena.trim(),
+      ...(postojeci?.slika ? { slika: postojeci.slika } : {}),
     };
     sacuvajRecept(recept);
     nav(`/recept/${encodeURIComponent(recept.id)}`);
@@ -217,6 +222,22 @@ export function FormaRecepta() {
               <input inputMode="numeric" value={dana} onChange={(e) => setDana(e.target.value)} />
             </label>
           </div>
+          <fieldset className="cipovi-grupa">
+            <legend>Obrok (može više)</legend>
+            <div className="cipovi">
+              {SVI_OBROCI.map((o) => (
+                <button
+                  key={o}
+                  type="button"
+                  className="cip"
+                  aria-pressed={obroci.includes(o)}
+                  onClick={() => setObroci((x) => (x.includes(o) ? x.filter((y) => y !== o) : [...x, o]))}
+                >
+                  {NAZIVI_OBROKA[o]}
+                </button>
+              ))}
+            </div>
+          </fieldset>
           <fieldset className="cipovi-grupa">
             <legend>Oznake</legend>
             <div className="cipovi">

@@ -1,4 +1,5 @@
 import type { DanKuvanja, Obrok, Plan, Podesavanja, Recept, Slot } from './tipovi';
+import { NAZIVI_OBROKA, SVI_OBROCI } from './tipovi';
 import { formatFaktor } from './kolicine';
 import { porcijaRec } from './mnozine';
 
@@ -11,10 +12,18 @@ export const DANI: InfoDana[] = [
   { id: 'sub', naziv: 'Subota', pokriva: ['Subota'] },
 ];
 
-export const OBROCI: { id: Obrok; naziv: string }[] = [
-  { id: 'rucak', naziv: 'Ručak' },
-  { id: 'vecera', naziv: 'Večera' },
-];
+export const OBROCI: { id: Obrok; naziv: string }[] = SVI_OBROCI.map((id) => ({ id, naziv: NAZIVI_OBROKA[id] }));
+
+const PODRAZUMEVANI_OBROCI: Obrok[] = ['rucak', 'vecera'];
+
+/** Za koje obroke je recept (stari recepti bez polja: ručak i večera). */
+export function obrociRecepta(r: Recept): Obrok[] {
+  return r.obroci && r.obroci.length ? r.obroci : PODRAZUMEVANI_OBROCI;
+}
+
+export function zaObrok(r: Recept, o: Obrok): boolean {
+  return obrociRecepta(r).includes(o);
+}
 
 export function infoDana(id: DanKuvanja): InfoDana {
   return DANI.find((d) => d.id === id)!;
@@ -22,18 +31,15 @@ export function infoDana(id: DanKuvanja): InfoDana {
 
 const prazanSlot = (): Slot => ({ receptId: null, nosim: false });
 
+const prazanDan = () => ({ dorucak: prazanSlot(), rucak: prazanSlot(), vecera: prazanSlot() });
+
 export function prazanPlan(): Plan {
-  return {
-    ned: { rucak: prazanSlot(), vecera: prazanSlot() },
-    uto: { rucak: prazanSlot(), vecera: prazanSlot() },
-    cet: { rucak: prazanSlot(), vecera: prazanSlot() },
-    sub: { rucak: prazanSlot(), vecera: prazanSlot() },
-  };
+  return { ned: prazanDan(), uto: prazanDan(), cet: prazanDan(), sub: prazanDan() };
 }
 
-/** Obroci koji se računaju (večera samo ako je uključena). */
+/** Obroci koji se računaju (doručak i večera samo ako su uključeni). */
 export function aktivniObroci(pod: Podesavanja): Obrok[] {
-  return pod.planirajVeceru ? ['rucak', 'vecera'] : ['rucak'];
+  return SVI_OBROCI.filter((o) => o === 'rucak' || (o === 'dorucak' ? pod.planirajDorucak : pod.planirajVeceru));
 }
 
 export function porcijeZaDan(dan: DanKuvanja, pod: Podesavanja): number {
@@ -103,15 +109,25 @@ function promesaj<T>(niz: T[], rng: () => number): T[] {
   return a;
 }
 
-/** Popunjava sve aktivne obroke nasumično, bez ponavljanja dok ima recepata. */
+/**
+ * Popunjava sve aktivne obroke nasumično, receptima za taj obrok,
+ * bez ponavljanja dok ima recepata. Obrok za koji nema nijednog recepta ostaje kakav je.
+ */
 export function nasumicnoPopuni(plan: Plan, recepti: Recept[], pod: Podesavanja, rng: () => number = Math.random): Plan {
-  if (recepti.length === 0) return plan;
-  let spremnik: Recept[] = [];
-  const sledeci = () => {
-    if (spremnik.length === 0) spremnik = promesaj(recepti, rng);
-    return spremnik.pop()!;
-  };
+  const iskorisceni = new Set<string>();
   let novi = plan;
-  for (const d of DANI) for (const o of aktivniObroci(pod)) novi = postaviRecept(novi, d.id, o, sledeci().id);
+  for (const d of DANI)
+    for (const o of aktivniObroci(pod)) {
+      const kandidati = recepti.filter((r) => zaObrok(r, o));
+      if (kandidati.length === 0) continue;
+      let slobodni = kandidati.filter((r) => !iskorisceni.has(r.id));
+      if (slobodni.length === 0) {
+        kandidati.forEach((r) => iskorisceni.delete(r.id));
+        slobodni = kandidati;
+      }
+      const izabran = promesaj(slobodni, rng)[0];
+      iskorisceni.add(izabran.id);
+      novi = postaviRecept(novi, d.id, o, izabran.id);
+    }
   return novi;
 }

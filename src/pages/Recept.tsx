@@ -4,11 +4,12 @@ import { useKuvarica } from '../store/Kuvarica';
 import { BOJE_KATEGORIJA, Ilustracija } from '../components/Ilustracija';
 import { IkonaFrizider, IkonaLjudi, IkonaMinus, IkonaPlus, IkonaSat, IkonaSneg } from '../components/Ikone';
 import { Modal, Potvrda } from '../components/Modal';
+import { putanjaSlike } from '../components/KarticaRecepta';
 import { useObavestenje } from '../components/Obavestenje';
 import { formatirajKolicinu, skaliraj } from '../lib/kolicine';
 import { danRec, porcijaRec } from '../lib/mnozine';
-import { DANI, OBROCI } from '../lib/plan';
-import { OZNAKA_STAKLO, OZNAKA_ZAMRZAVA, type DanKuvanja, type Obrok } from '../lib/tipovi';
+import { DANI, OBROCI, obrociRecepta } from '../lib/plan';
+import { NAZIVI_OBROKA, OZNAKA_STAKLO, OZNAKA_ZAMRZAVA, type DanKuvanja, type Obrok } from '../lib/tipovi';
 
 export function ReceptStrana() {
   const { id } = useParams();
@@ -19,7 +20,7 @@ export function ReceptStrana() {
   const [brisanje, setBrisanje] = useState(false);
   const [uPlan, setUPlan] = useState(false);
   const [dan, setDan] = useState<DanKuvanja>('ned');
-  const [obrok, setObrok] = useState<Obrok>('rucak');
+  const [obrok, setObrok] = useState<Obrok>(recept ? obrociRecepta(recept)[0] : 'rucak');
   const [napomena, setNapomena] = useState(recept?.napomena ?? '');
   const [sacuvano, setSacuvano] = useState(true);
   const { prikazi, element } = useObavestenje();
@@ -27,6 +28,7 @@ export function ReceptStrana() {
   useEffect(() => {
     setPorcije(recept?.porcije ?? 4);
     setNapomena(recept?.napomena ?? '');
+    if (recept) setObrok(obrociRecepta(recept)[0]);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
@@ -63,6 +65,7 @@ export function ReceptStrana() {
 
   const dodajUPlan = () => {
     if (obrok === 'vecera' && !stanje.podesavanja.planirajVeceru) postaviPodesavanja({ planirajVeceru: true });
+    if (obrok === 'dorucak' && !stanje.podesavanja.planirajDorucak) postaviPodesavanja({ planirajDorucak: true });
     postaviUPlan(dan, obrok, recept.id);
     setUPlan(false);
     const d = DANI.find((x) => x.id === dan)!;
@@ -75,8 +78,11 @@ export function ReceptStrana() {
         ← Svi recepti
       </Link>
 
+      {recept.slika && (
+        <img className="recept-foto" src={putanjaSlike(recept.slika)} alt={`Fotografija: ${recept.naziv}`} />
+      )}
       <header className="recept-glava kartica" style={{ background: b.pozadina }}>
-        <Ilustracija kategorija={recept.kategorija} velicina={96} />
+        {!recept.slika && <Ilustracija kategorija={recept.kategorija} velicina={96} />}
         <div>
           <p className="kategorija-oznaka" style={{ color: b.boja }}>
             {recept.kategorija}
@@ -93,6 +99,7 @@ export function ReceptStrana() {
               <IkonaFrizider size={18} /> {recept.dana} {danRec(recept.dana)} u frižideru
             </li>
           </ul>
+          <p className="obroci-tekst">Za: {obrociRecepta(recept).map((o) => NAZIVI_OBROKA[o].toLowerCase()).join(', ')}</p>
           {recept.tags.length > 0 && (
             <ul className="oznake-mini" aria-label="Oznake">
               {recept.tags.map((t) => (

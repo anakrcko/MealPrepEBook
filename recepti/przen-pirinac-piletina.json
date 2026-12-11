@@ -1,0 +1,87 @@
+{
+  "naziv": "Pržen pirinač sa piletinom",
+  "kategorija": "Piletina",
+  "tags": [
+    "Piletina",
+    "Pirinač",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 30,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "pileći file",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pirinač",
+      "q": 300,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "jaja",
+      "q": 3,
+      "u": "kom",
+      "k": "mlecno"
+    },
+    {
+      "n": "šargarepa",
+      "q": 2,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "grašak",
+      "q": 150,
+      "u": "g",
+      "k": "povrce"
+    },
+    {
+      "n": "mladi luk",
+      "q": 1,
+      "u": "veza",
+      "k": "povrce"
+    },
+    {
+      "n": "soja sos",
+      "q": 60,
+      "u": "ml",
+      "k": "konzerve"
+    },
+    {
+      "n": "beli luk",
+      "q": 2,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "ulje",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    }
+  ],
+  "koraci": [
+    "Pirinač skuvaj i raširi na tanjir da se ohladi (najbolje je onaj od juče).",
+    "Piletinu iseci na kockice i propri na ulju, pa skloni sa strane.",
+    "Na istom tiganju propri šargarepu isečenu na kockice i grašak, 4–5 minuta.",
+    "Pomeri povrće u stranu, umuti jaja i ispeci ih kao kajganu.",
+    "Dodaj pirinač, piletinu, beli luk i soja sos i prži na jakoj vatri 3–4 minuta.",
+    "Na kraju umešaj seckan mladi luk."
+  ],
+  "pakZajedno": "Sve zajedno u činiji.",
+  "pakOdvojeno": "Dodatni soja sos ili čili sos posebno.",
+  "podgrevanje": "Mikrotalasna 2 min uz malo vode ili tiganj 3–4 min.",
+  "fazaStart": "Skuvaj pirinač i raširi ga da se hladi",
+  "fazaDok": "iseci piletinu, šargarepu i mladi luk",
+  "napomena": ""
+}

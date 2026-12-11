@@ -46,19 +46,26 @@ export type Recept = {
   fazaStart: string;
   fazaDok: string;
   napomena: string;
+  /** Za koje obroke je recept. Ako nije zadato: ručak i večera. */
+  obroci?: Obrok[];
+  /** Putanja do fotografije, npr. „/slike/musaka.jpg“ (iz Pages CMS-a). */
+  slika?: string;
 };
 
 export type DanKuvanja = 'ned' | 'uto' | 'cet' | 'sub';
-export type Obrok = 'rucak' | 'vecera';
+export const SVI_OBROCI = ['dorucak', 'rucak', 'vecera'] as const;
+export type Obrok = (typeof SVI_OBROCI)[number];
+export const NAZIVI_OBROKA: Record<Obrok, string> = { dorucak: 'Doručak', rucak: 'Ručak', vecera: 'Večera' };
 
 export type Slot = { receptId: string | null; nosim: boolean };
-export type PlanDana = { rucak: Slot; vecera: Slot };
+export type PlanDana = { dorucak: Slot; rucak: Slot; vecera: Slot };
 export type Plan = Record<DanKuvanja, PlanDana>;
 
 export type Podesavanja = {
   porcijaPoObroku: number;
   cinijaPoDanu: number;
   planirajVeceru: boolean;
+  planirajDorucak: boolean;
 };
 
 export type RucnaStavka = { id: string; tekst: string; k: Odeljak };
@@ -76,4 +83,6 @@ export type Stanje = {
   podesavanja: Podesavanja;
   frizider: string[];
   spisak: StanjeSpiska;
+  /** Otisci početnih recepata pri poslednjem usklađivanju (id → otisak). */
+  seed: { otisci: Record<string, string> };
 };

@@ -1,0 +1,112 @@
+{
+  "naziv": "Lazanje",
+  "kategorija": "Mleveno meso",
+  "tags": [
+    "Mleveno meso",
+    "Testenina",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 90,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "kore za lazanje",
+      "q": 250,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "mleveno meso",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pelat paradajz",
+      "q": 400,
+      "u": "g",
+      "k": "konzerve"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "beli luk",
+      "q": 2,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "mleko",
+      "q": 600,
+      "u": "ml",
+      "k": "mlecno"
+    },
+    {
+      "n": "puter",
+      "q": 50,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "brašno",
+      "q": 3,
+      "u": "kašika",
+      "k": "testenine"
+    },
+    {
+      "n": "kačkavalj",
+      "q": 150,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "muskatni oraščić",
+      "q": 1,
+      "u": "prstohvat",
+      "k": "zacini"
+    },
+    {
+      "n": "origano",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "ulje",
+      "q": 2,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Napravi sos: luk, beli luk i meso prži 10 minuta, dodaj pelat i origano i kuvaj 20 minuta.",
+    "Bešamel: na puteru propri brašno, pa postepeno dodaj mleko uz mešanje dok se ne zgusne. Posoli i dodaj muskatni oraščić.",
+    "Uključi rernu na 190 °C.",
+    "U pleh ređaj: malo sosa, kore, meso, bešamel. Ponovi 3 puta.",
+    "Na vrh stavi bešamel i rendani kačkavalj.",
+    "Peci 40 minuta i ostavi da odstoji 15 minuta pre sečenja."
+  ],
+  "pakZajedno": "Parče lazanje u činiji.",
+  "pakOdvojeno": "Salata posebno.",
+  "podgrevanje": "Mikrotalasna 3 min ili rerna 180 °C 15 min, pokriveno folijom.",
+  "fazaStart": "Stavi sos od mesa da se krčka",
+  "fazaDok": "napravi bešamel i izrendaj kačkavalj",
+  "napomena": ""
+}

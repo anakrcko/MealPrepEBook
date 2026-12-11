@@ -2,13 +2,15 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useKuvarica } from '../store/Kuvarica';
 import { KarticaRecepta } from '../components/KarticaRecepta';
-import { OZNAKE } from '../lib/tipovi';
+import { NAZIVI_OBROKA, OZNAKE, SVI_OBROCI, type Obrok } from '../lib/tipovi';
 import { sadrzi } from '../lib/tekst';
+import { zaObrok } from '../lib/plan';
 
 export function Recepti() {
   const { stanje } = useKuvarica();
   const [upit, setUpit] = useState('');
   const [izabrane, setIzabrane] = useState<string[]>([]);
+  const [obrok, setObrok] = useState<Obrok | null>(null);
 
   const sveOznake = useMemo(() => {
     const s = new Set<string>(OZNAKE);
@@ -19,6 +21,7 @@ export function Recepti() {
   const lista = stanje.recepti
     .filter((r) => sadrzi(r.naziv, upit))
     .filter((r) => izabrane.every((t) => r.tags.includes(t)))
+    .filter((r) => !obrok || zaObrok(r, obrok))
     .sort((a, b) => a.naziv.localeCompare(b.naziv, 'sr'));
 
   const prebaci = (t: string) => setIzabrane((x) => (x.includes(t) ? x.filter((y) => y !== t) : [...x, t]));
@@ -36,6 +39,19 @@ export function Recepti() {
           <input type="search" value={upit} onChange={(e) => setUpit(e.target.value)} placeholder="npr. spagete, cufte…" />
         </label>
         <fieldset className="cipovi-grupa">
+          <legend>Obrok</legend>
+          <div className="cipovi">
+            <button type="button" className="cip" aria-pressed={obrok === null} onClick={() => setObrok(null)}>
+              Svi
+            </button>
+            {SVI_OBROCI.map((o) => (
+              <button key={o} type="button" className="cip" aria-pressed={obrok === o} onClick={() => setObrok(obrok === o ? null : o)}>
+                {NAZIVI_OBROKA[o]}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+        <fieldset className="cipovi-grupa">
           <legend>Oznake (prikazuje recepte koji imaju sve izabrane)</legend>
           <div className="cipovi">
             {sveOznake.map((t) => (
@@ -44,8 +60,15 @@ export function Recepti() {
               </button>
             ))}
           </div>
-          {izabrane.length > 0 && (
-            <button type="button" className="dugme-link" onClick={() => setIzabrane([])}>
+          {(izabrane.length > 0 || obrok) && (
+            <button
+              type="button"
+              className="dugme-link"
+              onClick={() => {
+                setIzabrane([]);
+                setObrok(null);
+              }}
+            >
               Poništi filtere
             </button>
           )}

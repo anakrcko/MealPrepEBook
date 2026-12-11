@@ -28,7 +28,19 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff,woff2}'],
+        globIgnores: ['slike/**'],
         navigateFallback: 'index.html',
+        // Fotografije recepata se čuvaju tek kad se jednom vide (da instalacija ostane mala).
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.includes('/slike/'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'slike-recepata',
+              expiration: { maxEntries: 200, maxAgeSeconds: 60 * 60 * 24 * 180 },
+            },
+          },
+        ],
       },
     }),
   ],

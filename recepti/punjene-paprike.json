@@ -1,0 +1,100 @@
+{
+  "naziv": "Punjene paprike",
+  "kategorija": "Mleveno meso",
+  "tags": [
+    "Mleveno meso",
+    "Pirinač",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 90,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "paprika babura",
+      "q": 8,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "mleveno meso",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pirinač",
+      "q": 100,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "jaja",
+      "q": 1,
+      "u": "kom",
+      "k": "mlecno"
+    },
+    {
+      "n": "paradajz pire",
+      "q": 500,
+      "u": "ml",
+      "k": "konzerve"
+    },
+    {
+      "n": "brašno",
+      "q": 1,
+      "u": "kašika",
+      "k": "testenine"
+    },
+    {
+      "n": "slatka paprika",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "peršun",
+      "q": 1,
+      "u": "veza",
+      "k": "povrce"
+    },
+    {
+      "n": "ulje",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Paprikama izvadi semenke.",
+    "Luk propri na ulju, pa dodaj meso, opran pirinač, slatku papriku, so i seckan peršun. Prži 5 minuta i umešaj jaje.",
+    "Napuni paprike, ne do vrha jer pirinač naraste.",
+    "Ređaj ih uspravno u šerpu.",
+    "Brašno propri na kašici ulja, dodaj paradajz pire i 500 ml vode i prelij preko paprika.",
+    "Kuvaj poklopljeno na tihoj vatri 60 minuta."
+  ],
+  "pakZajedno": "Dve paprike sa sosom u činiji.",
+  "pakOdvojeno": "Kisela pavlaka posebno, po želji.",
+  "podgrevanje": "Mikrotalasna 3 min, poklopljeno.",
+  "fazaStart": "Napuni paprike i stavi ih da se krčkaju",
+  "fazaDok": "operi sudove i spremi činije",
+  "napomena": ""
+}

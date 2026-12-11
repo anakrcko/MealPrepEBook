@@ -1,0 +1,92 @@
+{
+  "naziv": "Pileći kari sa pavlakom",
+  "kategorija": "Piletina",
+  "tags": [
+    "Piletina",
+    "Pirinač",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 40,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "pileći file",
+      "q": 600,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pirinač",
+      "q": 300,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "beli luk",
+      "q": 2,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "kari začin",
+      "q": 2,
+      "u": "kašika",
+      "k": "zacini"
+    },
+    {
+      "n": "pavlaka za kuvanje",
+      "q": 200,
+      "u": "ml",
+      "k": "mlecno"
+    },
+    {
+      "n": "pelat paradajz",
+      "q": 200,
+      "u": "g",
+      "k": "konzerve"
+    },
+    {
+      "n": "grašak",
+      "q": 150,
+      "u": "g",
+      "k": "povrce"
+    },
+    {
+      "n": "ulje",
+      "q": 2,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Pirinač skuvaj u posoljenoj vodi.",
+    "Crni luk iseci sitno i dinstaj na ulju 5 minuta, pa dodaj beli luk i kari i prži još 1 minut.",
+    "Dodaj piletinu isečenu na kocke i propri sa svih strana.",
+    "Dodaj pelat i grašak i kuvaj 10 minuta.",
+    "Umešaj pavlaku, posoli i kuvaj još 3–4 minuta, dok se sos ne zgusne."
+  ],
+  "pakZajedno": "Pirinač i kari jedno pored drugog u istoj činiji.",
+  "pakOdvojeno": "",
+  "podgrevanje": "Mikrotalasna 2–3 min. Promešaj na pola, sos se lako odvoji.",
+  "fazaStart": "Stavi pirinač da se kuva",
+  "fazaDok": "izdinstaj luk sa karijem i propri piletinu",
+  "napomena": ""
+}

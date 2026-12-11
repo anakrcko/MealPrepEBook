@@ -175,10 +175,16 @@ export function NedeljniPlan() {
       <section className="kartica podesavanja" aria-label="Podešavanja plana">
         <Brojac oznaka="Porcija po obroku" vrednost={pod.porcijaPoObroku} min={1} max={12} onPromena={(n) => postaviPodesavanja({ porcijaPoObroku: n })} />
         <Brojac oznaka="Činija na posao po danu" vrednost={pod.cinijaPoDanu} min={0} max={8} onPromena={(n) => postaviPodesavanja({ cinijaPoDanu: n })} />
-        <label className="prekidac">
-          <input type="checkbox" role="switch" checked={pod.planirajVeceru} onChange={(e) => postaviPodesavanja({ planirajVeceru: e.target.checked })} />
-          <span>Planiraj i večeru</span>
-        </label>
+        <div className="prekidaci">
+          <label className="prekidac">
+            <input type="checkbox" role="switch" checked={pod.planirajDorucak} onChange={(e) => postaviPodesavanja({ planirajDorucak: e.target.checked })} />
+            <span>Planiraj i doručak</span>
+          </label>
+          <label className="prekidac">
+            <input type="checkbox" role="switch" checked={pod.planirajVeceru} onChange={(e) => postaviPodesavanja({ planirajVeceru: e.target.checked })} />
+            <span>Planiraj i večeru</span>
+          </label>
+        </div>
       </section>
 
       <div className="akcije">
@@ -263,6 +269,7 @@ export function NedeljniPlan() {
         otvoren={izbor !== null}
         naslov={izbor ? `${DANI.find((d) => d.id === izbor.dan)!.naziv} – ${OBROCI.find((o) => o.id === izbor.obrok)!.naziv.toLowerCase()}` : ''}
         recepti={recepti}
+        obrok={izbor?.obrok}
         onIzaberi={(id) => izbor && postaviUPlan(izbor.dan, izbor.obrok, id)}
         onUkloni={izbor && plan[izbor.dan][izbor.obrok].receptId ? () => postaviUPlan(izbor.dan, izbor.obrok, null) : undefined}
         onZatvori={() => setIzbor(null)}

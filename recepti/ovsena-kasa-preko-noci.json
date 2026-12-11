@@ -1,0 +1,31 @@
+{
+  "naziv": "Ovsena kaša preko noći",
+  "kategorija": "Ostalo",
+  "tags": ["Za poneti u staklenoj činiji", "Čuva se 3+ dana"],
+  "obroci": ["dorucak"],
+  "porcije": 4,
+  "vreme": 10,
+  "dana": 3,
+  "sastojci": [
+    { "n": "ovsene pahuljice", "q": 200, "u": "g", "k": "testenine" },
+    { "n": "mleko", "q": 400, "u": "ml", "k": "mlecno" },
+    { "n": "grčki jogurt", "q": 200, "u": "g", "k": "mlecno" },
+    { "n": "chia semenke", "q": 2, "u": "kašika", "k": "ostalo" },
+    { "n": "med", "q": 2, "u": "kašika", "k": "ostalo" },
+    { "n": "cimet", "q": 1, "u": "kašičica", "k": "zacini" },
+    { "n": "banana", "q": 2, "u": "kom", "k": "povrce" },
+    { "n": "smrznuto bobičasto voće", "q": 200, "u": "g", "k": "ostalo" }
+  ],
+  "koraci": [
+    "U činiji pomešaj pahuljice, mleko, jogurt, chia semenke, med i cimet.",
+    "Rasporedi u 4 tegle ili staklene činije.",
+    "Preko stavi isečenu bananu i smrznuto voće. Voće će se odmrznuti preko noći.",
+    "Zatvori i ostavi u frižider najmanje 6 sati."
+  ],
+  "pakZajedno": "Kaša i voće u istoj tegli.",
+  "pakOdvojeno": "Orasi ili musli posebno, da ostanu hrskavi.",
+  "podgrevanje": "Jede se hladno. Ako voliš toplo: mikrotalasna 1 min uz kašiku mleka.",
+  "fazaStart": "Pomešaj pahuljice, mleko, jogurt i chia semenke",
+  "fazaDok": "iseci bananu i rasporedi voće u tegle",
+  "napomena": ""
+}

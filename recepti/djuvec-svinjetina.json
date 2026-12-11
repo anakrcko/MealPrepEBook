@@ -1,0 +1,99 @@
+{
+  "naziv": "Đuveč sa svinjetinom",
+  "kategorija": "Svinjetina",
+  "tags": [
+    "Svinjetina",
+    "Pirinač",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 100,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "svinjski vrat",
+      "q": 700,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pirinač",
+      "q": 150,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "crni luk",
+      "q": 2,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "paprika",
+      "q": 3,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "šargarepa",
+      "q": 2,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "tikvica",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "pelat paradajz",
+      "q": 400,
+      "u": "g",
+      "k": "konzerve"
+    },
+    {
+      "n": "slatka paprika",
+      "q": 2,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "lovorov list",
+      "q": 2,
+      "u": "kom",
+      "k": "zacini"
+    },
+    {
+      "n": "ulje",
+      "q": 4,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Meso iseci na kocke i propri na ulju u većoj šerpi.",
+    "Dodaj luk i dinstaj 5 minuta, pa slatku papriku i 300 ml vode. Kuvaj poklopljeno 40 minuta.",
+    "Uključi rernu na 190 °C.",
+    "Prebaci meso u pleh i dodaj seckanu papriku, šargarepu, tikvicu, pelat, opran pirinač i lovor.",
+    "Nalij sa 500 ml vode, posoli i peci 40 minuta, dok pirinač ne omekša."
+  ],
+  "pakZajedno": "Sve zajedno.",
+  "pakOdvojeno": "Kiselo mleko posebno.",
+  "podgrevanje": "Mikrotalasna 3 min, poklopljeno.",
+  "fazaStart": "Stavi meso da se dinsta. Đuveč najduže traje",
+  "fazaDok": "iseci sve povrće za pleh",
+  "napomena": ""
+}

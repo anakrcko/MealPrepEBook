@@ -1,0 +1,94 @@
+{
+  "naziv": "Teriyaki piletina sa pirinčem",
+  "kategorija": "Piletina",
+  "tags": [
+    "Piletina",
+    "Pirinač",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 35,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "pileći file",
+      "q": 600,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pirinač",
+      "q": 300,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "soja sos",
+      "q": 80,
+      "u": "ml",
+      "k": "konzerve"
+    },
+    {
+      "n": "med",
+      "q": 2,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "beli luk",
+      "q": 2,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "đumbir",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "kukuruzni skrob",
+      "q": 1,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "brokoli",
+      "q": 400,
+      "u": "g",
+      "k": "povrce"
+    },
+    {
+      "n": "susam",
+      "q": 1,
+      "u": "kašika",
+      "k": "zacini"
+    },
+    {
+      "n": "ulje",
+      "q": 2,
+      "u": "kašika",
+      "k": "ostalo"
+    }
+  ],
+  "koraci": [
+    "Pirinač operi i skuvaj u dvostrukoj količini posoljene vode, oko 15 minuta.",
+    "Piletinu iseci na kockice. Umešaj soja sos, med, sitno seckan beli luk, đumbir, skrob i 50 ml vode.",
+    "Brokoli podeli na cvetiće i kuvaj na pari 4–5 minuta, da ostane čvrst.",
+    "Na ulju propri piletinu 6–7 minuta, dok ne dobije boju.",
+    "Prelij sosom i kuvaj 2–3 minuta, dok se ne zgusne i ne postane sjajan.",
+    "Pospi susamom i služi sa pirinčem i brokolijem."
+  ],
+  "pakZajedno": "Pirinač na dno, preko piletina sa sosom i brokoli sa strane.",
+  "pakOdvojeno": "Susam i dodatni soja sos u maloj kutijici.",
+  "podgrevanje": "Mikrotalasna 2–3 min uz kašiku vode preko pirinča, poklopljeno.",
+  "fazaStart": "Stavi pirinač da se kuva",
+  "fazaDok": "iseci piletinu, napravi teriyaki sos i skuvaj brokoli na pari",
+  "napomena": ""
+}

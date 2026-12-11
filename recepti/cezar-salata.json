@@ -1,0 +1,95 @@
+{
+  "naziv": "Cezar salata",
+  "kategorija": "Salate",
+  "tags": [
+    "Piletina",
+    "Za poneti u staklenoj činiji"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 30,
+  "dana": 2,
+  "sastojci": [
+    {
+      "n": "pileći file",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "zelena salata",
+      "q": 2,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "hleb za krutone",
+      "q": 200,
+      "u": "g",
+      "k": "ostalo"
+    },
+    {
+      "n": "parmezan",
+      "q": 60,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "majonez",
+      "q": 4,
+      "u": "kašika",
+      "k": "konzerve"
+    },
+    {
+      "n": "grčki jogurt",
+      "q": 150,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "senf",
+      "q": 1,
+      "u": "kašičica",
+      "k": "konzerve"
+    },
+    {
+      "n": "limun",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "beli luk",
+      "q": 1,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "maslinovo ulje",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Piletinu posoli i ispeci na grill tiganju, 5–6 minuta sa svake strane. Ohladi je i iseci na trake.",
+    "Hleb iseci na kockice, prelij maslinovim uljem i peci u rerni na 200 °C 8–10 minuta.",
+    "Dresing: umešaj majonez, jogurt, senf, sok od pola limuna, beli luk i pola parmezana.",
+    "Salatu operi, dobro osuši i natrgaj."
+  ],
+  "pakZajedno": "Salata na dno, piletina preko.",
+  "pakOdvojeno": "Dresing, krutoni i parmezan posebno. Meša se tek pred jelo.",
+  "podgrevanje": "Ne podgreva se. Jede se hladno.",
+  "fazaStart": "Ispeci piletinu na grill tiganju",
+  "fazaDok": "ispeci krutone, napravi dresing i operi salatu",
+  "napomena": ""
+}

@@ -1,0 +1,103 @@
+{
+  "naziv": "Pileće tortilje",
+  "kategorija": "Piletina",
+  "tags": [
+    "Piletina",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 30,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "pileći file",
+      "q": 600,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "tortilje",
+      "q": 8,
+      "u": "kom",
+      "k": "testenine"
+    },
+    {
+      "n": "paprika",
+      "q": 2,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "kukuruz šećerac",
+      "q": 150,
+      "u": "g",
+      "k": "konzerve"
+    },
+    {
+      "n": "kisela pavlaka",
+      "q": 180,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "kačkavalj",
+      "q": 100,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "zelena salata",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "slatka paprika",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "kim",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "ulje",
+      "q": 2,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Piletinu iseci na trake i začini solju, slatkom paprikom i kimom.",
+    "Propri je na ulju 6–7 minuta.",
+    "Dodaj luk i papriku isečene na trake i prži još 5 minuta. Na kraju umešaj kukuruz.",
+    "Izrendaj kačkavalj i iseci salatu.",
+    "Tortilje puni tek pred jelo: pavlaka, salata, piletina, kačkavalj."
+  ],
+  "pakZajedno": "Fil od piletine i povrća u činiji.",
+  "pakOdvojeno": "Tortilje u kesi, a pavlaka, kačkavalj i salata posebno. Tortilja se puni pred jelo.",
+  "podgrevanje": "Fil u mikrotalasnu 1–2 min, a tortilju kratko na suv tiganj ili 15 sekundi u mikrotalasnu.",
+  "fazaStart": "Propri piletinu sa začinima",
+  "fazaDok": "iseci povrće i salatu i izrendaj kačkavalj",
+  "napomena": ""
+}

@@ -1,5 +1,5 @@
-import type { Recept, Sastojak } from './tipovi';
-import { JEDINICE, KATEGORIJE, ODELJCI } from './tipovi';
+import type { Obrok, Recept, Sastojak } from './tipovi';
+import { JEDINICE, KATEGORIJE, ODELJCI, SVI_OBROCI } from './tipovi';
 
 export const APP_ID = 'mealprep-kuvarica';
 export const VERZIJA_IZVOZA = 1;
@@ -40,6 +40,11 @@ export function validirajRecept(x: unknown, redni: number): Recept {
     throw new Error(`${opis}: „koraci“ moraju biti lista tekstova.`);
   if (r.tags !== undefined && (!Array.isArray(r.tags) || !r.tags.every(jeTekst)))
     throw new Error(`${opis}: „tags“ moraju biti lista tekstova.`);
+  if (r.obroci !== undefined && r.obroci !== null) {
+    if (!Array.isArray(r.obroci) || !r.obroci.every((o) => (SVI_OBROCI as readonly unknown[]).includes(o)))
+      throw new Error(`${opis}: „obroci“ mogu biti samo: ${SVI_OBROCI.join(', ')}.`);
+  }
+  const obroci = Array.isArray(r.obroci) && r.obroci.length ? (r.obroci as Obrok[]) : undefined;
 
   const sastojci: Sastojak[] = r.sastojci.map((s: unknown, i: number) => {
     const sg = `${opis}, sastojak br. ${i + 1}`;
@@ -70,7 +75,54 @@ export function validirajRecept(x: unknown, redni: number): Recept {
     fazaStart: tekstIliPrazno(r.fazaStart),
     fazaDok: tekstIliPrazno(r.fazaDok),
     napomena: tekstIliPrazno(r.napomena),
+    ...(obroci ? { obroci } : {}),
+    ...(jeTekst(r.slika) && r.slika.trim() ? { slika: r.slika.trim() } : {}),
   };
+}
+
+/**
+ * Popravlja ono što CMS može da ostavi prazno (null, "" ili izostavljeno),
+ * pa tek onda proverava recept. Id se uzima iz imena fajla.
+ */
+export function pripremiIzFajla(sirovo: unknown, id: string, redni: number): Recept {
+  if (!sirovo || typeof sirovo !== 'object') throw new Error(`Fajl „${id}“ nije ispravan recept.`);
+  const r = { ...(sirovo as Record<string, unknown>) };
+  r.id = id;
+  r.tags = Array.isArray(r.tags) ? r.tags.filter(jeTekst) : [];
+  r.obroci = Array.isArray(r.obroci) ? r.obroci.filter((o) => (SVI_OBROCI as readonly unknown[]).includes(o)) : undefined;
+  r.koraci = Array.isArray(r.koraci) ? r.koraci.filter((k) => jeTekst(k) && k.trim()) : [];
+  r.sastojci = Array.isArray(r.sastojci)
+    ? r.sastojci
+        .filter((s) => s && typeof s === 'object' && jeTekst((s as Record<string, unknown>).n) && ((s as Record<string, unknown>).n as string).trim())
+        .map((s) => {
+          const o = { ...(s as Record<string, unknown>) };
+          if (typeof o.q === 'string') o.q = o.q.trim() === '' ? null : Number(o.q.replace(',', '.'));
+          if (o.q === undefined || (typeof o.q === 'number' && !Number.isFinite(o.q))) o.q = null;
+          if (!jeTekst(o.u) || !o.u) o.u = o.q === null ? 'po ukusu' : 'kom';
+          if (!jeTekst(o.k) || !o.k) o.k = 'ostalo';
+          return o;
+        })
+    : [];
+  return validirajRecept(r, redni);
+}
+
+export type RezultatFajlova = { recepti: Recept[]; greske: string[] };
+
+/** Učitava recepte iz mape „putanja → sadržaj“ (npr. import.meta.glob). Neispravne preskače. */
+export function receptiIzFajlova(fajlovi: Record<string, unknown>): RezultatFajlova {
+  const recepti: Recept[] = [];
+  const greske: string[] = [];
+  Object.keys(fajlovi)
+    .sort()
+    .forEach((putanja, i) => {
+      const id = putanja.split('/').pop()!.replace(/\.json$/i, '');
+      try {
+        recepti.push(pripremiIzFajla(fajlovi[putanja], id, i + 1));
+      } catch (e) {
+        greske.push(`${putanja}: ${(e as Error).message}`);
+      }
+    });
+  return { recepti, greske };
 }
 
 /** Čita JSON izvoz (objekat sa „recepti“ ili čista lista). Baca Error sa porukom. */

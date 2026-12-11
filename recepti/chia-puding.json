@@ -1,0 +1,29 @@
+{
+  "naziv": "Chia puding sa voćem",
+  "kategorija": "Ostalo",
+  "tags": ["Za poneti u staklenoj činiji", "Čuva se 3+ dana"],
+  "obroci": ["dorucak"],
+  "porcije": 4,
+  "vreme": 10,
+  "dana": 3,
+  "sastojci": [
+    { "n": "chia semenke", "q": 80, "u": "g", "k": "ostalo" },
+    { "n": "mleko", "q": 500, "u": "ml", "k": "mlecno" },
+    { "n": "med", "q": 2, "u": "kašika", "k": "ostalo" },
+    { "n": "vanilin šećer", "q": 1, "u": "kom", "k": "ostalo" },
+    { "n": "grčki jogurt", "q": 200, "u": "g", "k": "mlecno" },
+    { "n": "smrznuto bobičasto voće", "q": 300, "u": "g", "k": "ostalo" }
+  ],
+  "koraci": [
+    "Umešaj chia semenke, mleko, med i vanilin šećer.",
+    "Posle 10 minuta promešaj još jednom, da se semenke ne zgrudvaju.",
+    "Rasporedi u 4 tegle, preko stavi jogurt i voće.",
+    "Ostavi u frižider najmanje 4 sata ili preko noći."
+  ],
+  "pakZajedno": "Puding, jogurt i voće u slojevima u tegli.",
+  "pakOdvojeno": "",
+  "podgrevanje": "Ne podgreva se. Jede se hladno.",
+  "fazaStart": "Pomešaj chia semenke sa mlekom",
+  "fazaDok": "posle 10 minuta promešaj i rasporedi u tegle",
+  "napomena": ""
+}

@@ -4,7 +4,7 @@ import { nasumicnoPopuni, postaviNosim, postaviRecept, prazanPlan, tekstSkuvaj, 
 import { recept } from './testPodaci';
 import { OZNAKA_ZAMRZAVA, type Podesavanja } from './tipovi';
 
-const pod: Podesavanja = { porcijaPoObroku: 4, cinijaPoDanu: 2, planirajVeceru: true };
+const pod: Podesavanja = { porcijaPoObroku: 4, cinijaPoDanu: 2, planirajVeceru: true, planirajDorucak: false };
 
 const dugo = recept('dugo', [], {
   naziv: 'Gulaš',
@@ -35,6 +35,25 @@ describe('nedeljni plan', () => {
     const plan = nasumicnoPopuni(prazanPlan(), recepti, pod);
     const ids = Object.values(plan).flatMap((d) => [d.rucak.receptId, d.vecera.receptId]);
     expect(new Set(ids).size).toBe(8);
+    expect(Object.values(plan).every((d) => d.dorucak.receptId === null)).toBe(true);
+  });
+
+  it('doručak bira samo doručke, a ručak i večera ne uzimaju doručke', () => {
+    const dorucci = [0, 1].map((i) => recept(`d${i}`, [], { obroci: ['dorucak'] }));
+    const ostali = Array.from({ length: 10 }, (_, i) => recept(`r${i}`, []));
+    const sve = { ...pod, planirajDorucak: true };
+    const plan = nasumicnoPopuni(prazanPlan(), [...dorucci, ...ostali], sve, () => 0.3);
+    const dani = Object.values(plan);
+    expect(dani.every((d) => d.dorucak.receptId?.startsWith('d'))).toBe(true);
+    expect(dani.every((d) => d.rucak.receptId?.startsWith('r') && d.vecera.receptId?.startsWith('r'))).toBe(true);
+    // 2 doručka na 4 dana: svaki se ponovi tek kad se iskoriste svi
+    const ids = dani.map((d) => d.dorucak.receptId);
+    expect(new Set(ids.slice(0, 2)).size).toBe(2);
+  });
+
+  it('bez doručaka u kuvarici doručak ostaje prazan', () => {
+    const plan = nasumicnoPopuni(prazanPlan(), [recept('r', [])], { ...pod, planirajDorucak: true });
+    expect(plan.ned.dorucak.receptId).toBeNull();
   });
 
   it('uklanja obrisan recept iz plana', () => {
@@ -75,6 +94,16 @@ describe('plan kuvanja', () => {
     expect(sal.broj).toBe(1);
     expect(sal.naslov).toContain('Ponedeljak');
     expect(dani[0].ukupnoCinija).toBe(5);
+  });
+
+  it('doručak: napomena da može veče pre', () => {
+    const d = recept('ovsena', [], { naziv: 'Ovsena kaša', obroci: ['dorucak'] });
+    const p = postaviRecept(prazanPlan(), 'uto', 'dorucak', 'ovsena');
+    const dani2 = generisiPlanKuvanja(p, [d], { ...pod, planirajDorucak: true });
+    expect(dani2[0].jela[0].obrokNaziv).toBe('Doručak');
+    expect(dani2[0].koraci.some((k) => k.startsWith('Doručak (Ovsena kaša)') && k.includes('veče pre'))).toBe(true);
+    // isključen doručak se ne računa
+    expect(generisiPlanKuvanja(p, [d], pod)).toEqual([]);
   });
 
   it('frižider ili zamrzivač prema danima i oznaci', () => {

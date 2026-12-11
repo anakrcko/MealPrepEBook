@@ -1,0 +1,90 @@
+{
+  "naziv": "Tuna salata",
+  "kategorija": "Salate",
+  "tags": [
+    "Testenina",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 20,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "tunjevina",
+      "q": 2,
+      "u": "kom",
+      "k": "konzerve"
+    },
+    {
+      "n": "testenina (fusili)",
+      "q": 250,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "kukuruz šećerac",
+      "q": 300,
+      "u": "g",
+      "k": "konzerve"
+    },
+    {
+      "n": "crveni pasulj",
+      "q": 400,
+      "u": "g",
+      "k": "konzerve"
+    },
+    {
+      "n": "paradajz čeri",
+      "q": 250,
+      "u": "g",
+      "k": "povrce"
+    },
+    {
+      "n": "krastavac",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "crveni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "limun",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "maslinovo ulje",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Testeninu skuvaj, isperi hladnom vodom i ocedi.",
+    "Tunjevinu ocedi, a pasulj i kukuruz isperi.",
+    "Iseci paradajz, krastavac i crveni luk.",
+    "Sve izmešaj i začini limunovim sokom, maslinovim uljem i solju."
+  ],
+  "pakZajedno": "Testenina, tunjevina, pasulj i kukuruz zajedno.",
+  "pakOdvojeno": "Krastavac i paradajz posebno ako se jede treći dan, da ne puste vodu.",
+  "podgrevanje": "Ne podgreva se. Jede se hladno.",
+  "fazaStart": "Stavi vodu za testeninu",
+  "fazaDok": "ocedi konzerve i iseci povrće",
+  "napomena": ""
+}

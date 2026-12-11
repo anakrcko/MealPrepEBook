@@ -1,0 +1,104 @@
+{
+  "naziv": "Burrito bowl sa mlevenim mesom",
+  "kategorija": "Mleveno meso",
+  "tags": [
+    "Mleveno meso",
+    "Pirinač",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 35,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "mleveno meso",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pirinač",
+      "q": 250,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "crveni pasulj",
+      "q": 400,
+      "u": "g",
+      "k": "konzerve"
+    },
+    {
+      "n": "kukuruz šećerac",
+      "q": 300,
+      "u": "g",
+      "k": "konzerve"
+    },
+    {
+      "n": "paprika",
+      "q": 2,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "paradajz pire",
+      "q": 100,
+      "u": "ml",
+      "k": "konzerve"
+    },
+    {
+      "n": "kim",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "slatka paprika",
+      "q": 2,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "kisela pavlaka",
+      "q": 180,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "limeta",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "ulje",
+      "q": 2,
+      "u": "kašika",
+      "k": "ostalo"
+    }
+  ],
+  "koraci": [
+    "Pirinač skuvaj i na kraju ga pokapaj sokom limete.",
+    "Na ulju propri luk, pa dodaj mleveno meso i prži 8 minuta.",
+    "Dodaj kim, slatku papriku i paradajz pire i kuvaj 5 minuta.",
+    "Papriku iseci na trake i kratko je propri na drugom tiganju.",
+    "Pasulj i kukuruz ocedi i isperi."
+  ],
+  "pakZajedno": "Pirinač, meso, pasulj, kukuruz i paprika, svako u svom delu činije.",
+  "pakOdvojeno": "Kisela pavlaka u maloj kutijici, dodaje se posle podgrevanja.",
+  "podgrevanje": "Skini poklopac sa pavlake, a činiju podgrej u mikrotalasnoj 2–3 min.",
+  "fazaStart": "Stavi pirinač da se kuva",
+  "fazaDok": "propri meso sa začinima i papriku, pa ocedi pasulj i kukuruz",
+  "napomena": ""
+}

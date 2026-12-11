@@ -1,0 +1,34 @@
+{
+  "naziv": "Jaja-mafini sa povrćem",
+  "kategorija": "Ostalo",
+  "tags": ["Za poneti u staklenoj činiji", "Čuva se 3+ dana", "Može da se zamrzne"],
+  "obroci": ["dorucak"],
+  "porcije": 4,
+  "vreme": 30,
+  "dana": 4,
+  "sastojci": [
+    { "n": "jaja", "q": 8, "u": "kom", "k": "mlecno" },
+    { "n": "paprika", "q": 1, "u": "kom", "k": "povrce" },
+    { "n": "mladi luk", "q": 1, "u": "veza", "k": "povrce" },
+    { "n": "spanać", "q": 100, "u": "g", "k": "povrce" },
+    { "n": "šunka", "q": 100, "u": "g", "k": "meso" },
+    { "n": "kačkavalj", "q": 80, "u": "g", "k": "mlecno" },
+    { "n": "mleko", "q": 50, "u": "ml", "k": "mlecno" },
+    { "n": "ulje", "q": 1, "u": "kašika", "k": "ostalo" },
+    { "n": "so", "q": null, "u": "po ukusu", "k": "zacini" },
+    { "n": "biber", "q": null, "u": "po ukusu", "k": "zacini" }
+  ],
+  "koraci": [
+    "Uključi rernu na 180 °C i podmaži kalup za 12 mafina uljem.",
+    "Papriku, mladi luk, spanać i šunku iseci sitno i rasporedi po kalupu.",
+    "Umuti jaja sa mlekom, solju i biberom pa prelij preko povrća, do 3/4 visine.",
+    "Pospi rendanim kačkavaljem.",
+    "Peci 20–22 minuta, dok se jaja ne stegnu. Ostavi 5 minuta u kalupu, pa izvadi."
+  ],
+  "pakZajedno": "3 mafina po činiji.",
+  "pakOdvojeno": "Kriška hleba ili paradajz posebno.",
+  "podgrevanje": "Mikrotalasna 30–40 sekundi ili hladno.",
+  "fazaStart": "Uključi rernu i iseci povrće za mafine",
+  "fazaDok": "operi sudove i spremi činije",
+  "napomena": ""
+}

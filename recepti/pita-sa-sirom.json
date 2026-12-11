@@ -1,0 +1,32 @@
+{
+  "naziv": "Pita sa sirom",
+  "kategorija": "Ostalo",
+  "tags": ["Za poneti u staklenoj činiji", "Čuva se 3+ dana", "Može da se zamrzne"],
+  "obroci": ["dorucak", "vecera"],
+  "porcije": 4,
+  "vreme": 60,
+  "dana": 3,
+  "sastojci": [
+    { "n": "kore za pitu", "q": 300, "u": "g", "k": "testenine" },
+    { "n": "mladi sir", "q": 300, "u": "g", "k": "mlecno" },
+    { "n": "jaja", "q": 3, "u": "kom", "k": "mlecno" },
+    { "n": "kisela pavlaka", "q": 180, "u": "g", "k": "mlecno" },
+    { "n": "mleko", "q": 150, "u": "ml", "k": "mlecno" },
+    { "n": "mineralna voda", "q": 100, "u": "ml", "k": "ostalo" },
+    { "n": "ulje", "q": 60, "u": "ml", "k": "ostalo" },
+    { "n": "so", "q": 1, "u": "kašičica", "k": "zacini" }
+  ],
+  "koraci": [
+    "Uključi rernu na 200 °C i podmaži manji pleh.",
+    "Izmešaj sir, jaja, pavlaku, mleko, mineralnu vodu, pola ulja i so.",
+    "Kore ređaj u pleh. Svaku ili svaku drugu namaži filom i blago je izgužvaj.",
+    "Ostatak fila i ulja prelij preko vrha.",
+    "Peci 35–40 minuta, dok ne porumeni. Pokrij krpom 10 minuta pre sečenja."
+  ],
+  "pakZajedno": "Parče pite u činiji.",
+  "pakOdvojeno": "Jogurt ili kiselo mleko posebno.",
+  "podgrevanje": "Rerna ili toster 180 °C 5–8 min, da ostane hrskava. Mikrotalasna 1 min.",
+  "fazaStart": "Uključi rernu i napravi fil za pitu",
+  "fazaDok": "operi sudove i spremi činije",
+  "napomena": ""
+}

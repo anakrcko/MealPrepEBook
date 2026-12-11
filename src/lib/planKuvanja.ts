@@ -72,6 +72,14 @@ export function generisiPlanKuvanja(plan: Plan, recepti: Recept[], pod: Podesava
       if (j.recept.fazaDok) koraci.push(`Dok se ${j.recept.naziv} kuva: ${malo(bezTacke(j.recept.fazaDok))}.`);
     }
 
+    // Doručak ne mora istog dana
+    const dorucci = poVremenu.filter((j) => j.obrok === 'dorucak');
+    if (dorucci.length) {
+      koraci.push(
+        `Doručak (${dorucci.map((j) => j.recept.naziv).join(', ')}) ne mora danas: možeš da ga spremiš i veče pre, pa ga ujutru samo izvadiš iz frižidera.`,
+      );
+    }
+
     // 4. dupla količina
     const veci = poVremenu.filter((j) => j.faktor > 1);
     if (veci.length) {

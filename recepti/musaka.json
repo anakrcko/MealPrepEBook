@@ -1,0 +1,94 @@
+{
+  "naziv": "Musaka",
+  "kategorija": "Mleveno meso",
+  "tags": [
+    "Mleveno meso",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana",
+    "Može da se zamrzne"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 90,
+  "dana": 4,
+  "sastojci": [
+    {
+      "n": "mleveno meso",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "krompir",
+      "q": 1,
+      "u": "kg",
+      "k": "povrce"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "jaja",
+      "q": 2,
+      "u": "kom",
+      "k": "mlecno"
+    },
+    {
+      "n": "mleko",
+      "q": 300,
+      "u": "ml",
+      "k": "mlecno"
+    },
+    {
+      "n": "kisela pavlaka",
+      "q": 180,
+      "u": "g",
+      "k": "mlecno"
+    },
+    {
+      "n": "slatka paprika",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "biber",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    },
+    {
+      "n": "ulje",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    }
+  ],
+  "koraci": [
+    "Uključi rernu na 200 °C.",
+    "Luk sitno iseci i dinstaj na ulju, dodaj meso i prži 10 minuta. Začini solju, biberom i slatkom paprikom.",
+    "Krompir oljušti i iseci na tanke kolutove.",
+    "U podmazan pleh ređaj sloj krompira, pa meso, pa opet krompir. Završi krompirom.",
+    "Nalij sa 200 ml vode i peci poklopljeno 40 minuta.",
+    "Umuti jaja, mleko i pavlaku, prelij preko musake i peci otkriveno još 20 minuta, da porumeni.",
+    "Ostavi da odstoji 15 minuta pre sečenja."
+  ],
+  "pakZajedno": "Komad musake u činiji.",
+  "pakOdvojeno": "Kiselo mleko ili salata posebno.",
+  "podgrevanje": "Mikrotalasna 3 min ili rerna 180 °C 15 min.",
+  "fazaStart": "Uključi rernu i složi musaku. Ona najduže traje",
+  "fazaDok": "umuti preliv i operi sudove",
+  "napomena": ""
+}

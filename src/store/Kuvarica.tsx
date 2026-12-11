@@ -3,9 +3,10 @@ import type { DanKuvanja, Obrok, Plan, Podesavanja, Recept, Stanje, StanjeSpiska
 import { pocetnoStanje, sacuvaj, ucitaj } from '../lib/storage';
 import { ukloniReceptIzPlana, postaviRecept, postaviNosim } from '../lib/plan';
 import { procitajIzvoz, spoji } from '../lib/uvozIzvoz';
-import seedPodaci from '../../seed/recepti.json';
+import { otisciZa } from '../lib/sinhronizacija';
+import { POCETNI_RECEPTI } from '../pocetniRecepti';
 
-export const SEED: Recept[] = procitajIzvoz(JSON.stringify(seedPodaci));
+export const SEED: Recept[] = POCETNI_RECEPTI;
 
 type Kontekst = {
   stanje: Stanje;
@@ -70,7 +71,7 @@ export function KuvaricaProvider({ children }: { children: ReactNode }) {
       const ids = new Set(SEED.map((r) => r.id));
       let plan = s.plan;
       for (const r of s.recepti) if (!ids.has(r.id)) plan = ukloniReceptIzPlana(plan, r.id);
-      return { ...s, recepti: pocetnoStanje(SEED).recepti, plan };
+      return { ...s, recepti: pocetnoStanje(SEED).recepti, plan, seed: { otisci: otisciZa(SEED) } };
     });
   }, []);
 

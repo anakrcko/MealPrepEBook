@@ -1,0 +1,30 @@
+{
+  "naziv": "Proteinske palačinke",
+  "kategorija": "Ostalo",
+  "tags": ["Za poneti u staklenoj činiji", "Čuva se 3+ dana", "Može da se zamrzne"],
+  "obroci": ["dorucak"],
+  "porcije": 4,
+  "vreme": 30,
+  "dana": 3,
+  "sastojci": [
+    { "n": "ovsene pahuljice", "q": 150, "u": "g", "k": "testenine" },
+    { "n": "jaja", "q": 4, "u": "kom", "k": "mlecno" },
+    { "n": "mladi sir", "q": 250, "u": "g", "k": "mlecno" },
+    { "n": "banana", "q": 2, "u": "kom", "k": "povrce" },
+    { "n": "mleko", "q": 200, "u": "ml", "k": "mlecno" },
+    { "n": "prašak za pecivo", "q": 1, "u": "kašičica", "k": "ostalo" },
+    { "n": "med", "q": 2, "u": "kašika", "k": "ostalo" },
+    { "n": "ulje", "q": 1, "u": "kašika", "k": "ostalo" }
+  ],
+  "koraci": [
+    "Sve osim meda i ulja izmiksaj štapnim mikserom u glatku smesu.",
+    "Ostavi 5 minuta da se pahuljice nabubre.",
+    "Tiganj blago premaži uljem pomoću papirnog ubrusa i peci male palačinke, oko 2 minuta sa svake strane.",    "Ohladi ih na rešetki pre pakovanja, da se ne ovlaže."
+  ],
+  "pakZajedno": "4–5 palačinki po činiji.",
+  "pakOdvojeno": "Med, voće ili jogurt u maloj kutijici.",
+  "podgrevanje": "Mikrotalasna 30–40 sekundi ili kratko na suvom tiganju.",
+  "fazaStart": "Izmiksaj smesu za palačinke",
+  "fazaDok": "peci palačinke i ređaj ih na rešetku da se hlade",
+  "napomena": ""
+}

@@ -1,0 +1,169 @@
+# Podešavanje za Pages CMS (https://app.pagescms.org)
+# Svaki recept je jedan JSON fajl u folderu recepti/. Ime fajla je id recepta.
+
+media:
+  input: public/slike
+  output: /slike
+
+content:
+  - name: recepti
+    label: Recepti
+    type: collection
+    path: recepti
+    format: json
+    filename: '{naziv}.json'
+    view:
+      fields: [naziv, kategorija, obroci, vreme]
+      primary: naziv
+      sort: [naziv, kategorija, vreme]
+      search: [naziv]
+      default:
+        sort: naziv
+        order: asc
+    fields:
+      - name: naziv
+        label: Naziv
+        type: string
+        required: true
+
+      - name: slika
+        label: Fotografija
+        type: image
+        description: 'Nije obavezno. Najbolje vodoravna slika, do 1 MB (jpg ili webp).'
+        options:
+          extensions: [jpg, jpeg, png, webp]
+
+      - name: kategorija
+        label: Kategorija
+        type: select
+        required: true
+        default: Piletina
+        options:
+          values: [Piletina, Mleveno meso, Svinjetina, Salate, Ostalo]
+
+      - name: obroci
+        label: Obrok
+        type: select
+        required: true
+        description: 'Za koji obrok je recept. Može više.'
+        default: [rucak, vecera]
+        options:
+          multiple: true
+          values:
+            - { value: dorucak, label: Doručak }
+            - { value: rucak, label: Ručak }
+            - { value: vecera, label: Večera }
+
+      - name: tags
+        label: Oznake
+        type: select
+        options:
+          multiple: true
+          values:
+            - Piletina
+            - Mleveno meso
+            - Svinjetina
+            - Pirinač
+            - Testenina
+            - Za poneti u staklenoj činiji
+            - Čuva se 3+ dana
+            - Može da se zamrzne
+
+      - name: porcije
+        label: Porcije
+        type: number
+        required: true
+        default: 4
+        options:
+          min: 1
+
+      - name: vreme
+        label: Vreme pripreme (min)
+        type: number
+        required: true
+        default: 30
+        options:
+          min: 0
+
+      - name: dana
+        label: Koliko dana stoji u frižideru
+        type: number
+        required: true
+        default: 3
+        options:
+          min: 0
+
+      - name: sastojci
+        label: Sastojci
+        type: object
+        list:
+          min: 1
+          collapsible:
+            collapsed: true
+            summary: '{fields.n}'
+        fields:
+          - name: n
+            label: Namirnica
+            type: string
+            required: true
+            description: 'Piši isto kao u drugim receptima (npr. „pileći file“, „crni luk“), da se na spisku sabere.'
+          - name: q
+            label: Količina
+            type: number
+            description: 'Decimale sa tačkom (npr. 1.5). Prazno za „po ukusu“.'
+            options:
+              min: 0
+          - name: u
+            label: Jedinica
+            type: select
+            required: true
+            default: g
+            options:
+              values: [g, kg, ml, l, kom, kašika, kašičica, čen, veza, prstohvat, po ukusu]
+          - name: k
+            label: Odeljak u prodavnici
+            type: select
+            required: true
+            default: ostalo
+            options:
+              values:
+                - { value: meso, label: Meso }
+                - { value: povrce, label: Povrće i voće }
+                - { value: mlecno, label: Mlečno }
+                - { value: testenine, label: Testenine i žitarice }
+                - { value: konzerve, label: Konzerve i sosovi }
+                - { value: zacini, label: Začini }
+                - { value: ostalo, label: Ostalo }
+
+      - name: koraci
+        label: Koraci pripreme
+        type: text
+        list:
+          min: 1
+        description: 'Jedan korak po polju.'
+
+      - name: fazaStart
+        label: Šta se prvo započne
+        type: string
+        description: 'Za plan kuvanja, npr. „Stavi pirinač da se kuva“.'
+
+      - name: fazaDok
+        label: Šta se radi dok se kuva
+        type: string
+        description: 'Za plan kuvanja, npr. „iseci povrće za salatu“.'
+
+      - name: pakZajedno
+        label: Pakovanje – šta ide zajedno
+        type: string
+
+      - name: pakOdvojeno
+        label: Pakovanje – šta ide odvojeno
+        type: string
+
+      - name: podgrevanje
+        label: Kako se podgreva
+        type: string
+
+      - name: napomena
+        label: Napomena
+        type: text

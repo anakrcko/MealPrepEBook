@@ -1,0 +1,98 @@
+{
+  "naziv": "Svinjske šnicle u sosu od pečuraka",
+  "kategorija": "Svinjetina",
+  "tags": [
+    "Svinjetina",
+    "Pirinač",
+    "Za poneti u staklenoj činiji",
+    "Čuva se 3+ dana"
+  ],
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 45,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "svinjske šnicle",
+      "q": 700,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pečurke",
+      "q": 400,
+      "u": "g",
+      "k": "povrce"
+    },
+    {
+      "n": "pavlaka za kuvanje",
+      "q": 200,
+      "u": "ml",
+      "k": "mlecno"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "beli luk",
+      "q": 2,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "brašno",
+      "q": 2,
+      "u": "kašika",
+      "k": "testenine"
+    },
+    {
+      "n": "pirinač",
+      "q": 250,
+      "u": "g",
+      "k": "testenine"
+    },
+    {
+      "n": "senf",
+      "q": 1,
+      "u": "kašičica",
+      "k": "konzerve"
+    },
+    {
+      "n": "ulje",
+      "q": 3,
+      "u": "kašika",
+      "k": "ostalo"
+    },
+    {
+      "n": "so",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    },
+    {
+      "n": "biber",
+      "q": null,
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Pirinač skuvaj u posoljenoj vodi.",
+    "Šnicle istuci, posoli, pobiberi i uvaljaj u brašno.",
+    "Propri ih na ulju sa obe strane po 3 minuta, pa ih izvadi.",
+    "Na istom tiganju dinstaj luk i pečurke 8 minuta, pa dodaj beli luk.",
+    "Dodaj pavlaku, senf i 100 ml vode, vrati šnicle i krčkaj 15 minuta."
+  ],
+  "pakZajedno": "Šnicla sa sosom preko pirinča.",
+  "pakOdvojeno": "",
+  "podgrevanje": "Mikrotalasna 2–3 min, poklopljeno, uz kašiku vode.",
+  "fazaStart": "Stavi pirinač da se kuva",
+  "fazaDok": "istuci i propri šnicle, pa napravi sos od pečuraka",
+  "napomena": ""
+}
