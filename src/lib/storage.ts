@@ -4,7 +4,13 @@ import { prazanPlan } from './plan';
 import { otisak, otisciZa, uskladi } from './sinhronizacija';
 
 export const KLJUC = 'mealprep-kuvarica-v1';
-export const VERZIJA_SEME = 3;
+export const VERZIJA_SEME = 4;
+
+/** Recepti za doručak dodati u verziji 3 (za ispravku u migraciji na v4). */
+const DORUCCI_IZ_V3 = [
+  'ovsena-kasa-preko-noci', 'jaja-mafini-povrce', 'chia-puding', 'proteinske-palacinke',
+  'burito-za-dorucak', 'pita-sa-sirom', 'integralni-sendvic-piletina',
+];
 
 export const PODRAZUMEVANA_PODESAVANJA: Podesavanja = {
   porcijaPoObroku: 4,
@@ -49,14 +55,20 @@ export function migriraj(sirovo: unknown, seed: Recept[]): Stanje {
   const recepti = Array.isArray(s.recepti) ? s.recepti : osnova.recepti;
 
   // v1 → v2: nije bilo „seed“. Početni recepti koje korisnik već ima smatraju se nepromenjenim
-  // (tako dobijaju buduće izmene iz CMS-a), a obrisani ostaju obrisani.
+  // (tako dobijaju buduće izmene iz CMS-a). Početni recept kog nema na uređaju ne može se
+  // razlikovati od novog, pa se tretira kao nov i dodaje se.
   let seedStanje = s.seed;
   if (!seedStanje || typeof seedStanje.otisci !== 'object') {
     const otisci: Record<string, string> = {};
     for (const r of seed) {
       const lokalni = recepti.find((x) => x.id === r.id);
-      otisci[r.id] = lokalni ? otisak(lokalni) : otisak(r);
+      if (lokalni) otisci[r.id] = otisak(lokalni);
     }
+    seedStanje = { otisci };
+  } else if ((s.verzija ?? 1) < 4) {
+    // v3 → v4: ispravka. Prelaz sa v1 je doručke dodate u v3 greškom označio kao obrisane.
+    const otisci = { ...seedStanje.otisci };
+    for (const id of DORUCCI_IZ_V3) if (!recepti.some((x) => x.id === id)) delete otisci[id];
     seedStanje = { otisci };
   }
 

@@ -66,10 +66,27 @@ describe('usklađivanje sa receptima iz CMS-a', () => {
     expect(uskladi(s, [a, b]).stanje).toBe(s);
   });
 
-  it('migracija sa v1: postojeći recepti dobijaju izmene, obrisani se ne vraćaju', () => {
+  it('migracija sa v1: postojeći recepti dobijaju izmene, a novi početni recepti se dodaju', () => {
     const v1 = { recepti: [a], plan: undefined };
     const s = migriraj(v1, [a, b]);
     const r = uskladi(s, [{ ...a, vreme: 50 }, b]);
-    expect(r.stanje.recepti.map((x) => [x.id, x.vreme])).toEqual([['a', 50]]);
+    expect(r.stanje.recepti.map((x) => [x.id, x.vreme])).toEqual([['a', 50], ['b', 30]]);
+  });
+
+  it('ispravka v3 → v4: doručci pogrešno označeni kao obrisani se dodaju', () => {
+    const ovsena = recept('ovsena-kasa-preko-noci', [], { naziv: 'Ovsena', obroci: ['dorucak'] });
+    const v3 = { verzija: 3, recepti: [a], seed: { otisci: { a: otisak(a), [ovsena.id]: otisak(ovsena), b: otisak(b) } } };
+    const r = uskladi(migriraj(v3, [a, b, ovsena]), [a, b, ovsena]);
+    // doručak se vraća, ali običan recept koji je korisnik obrisao (b) ostaje obrisan
+    expect(r.stanje.recepti.map((x) => x.id)).toEqual(['a', 'ovsena-kasa-preko-noci']);
+    // sledeće učitavanje (v4) više ništa ne menja
+    const v4 = JSON.parse(JSON.stringify(r.stanje));
+    expect(uskladi(migriraj(v4, [a, b, ovsena]), [a, b, ovsena]).dodato).toEqual([]);
+  });
+
+  it('v4: doručak koji je korisnik obrisao ostaje obrisan', () => {
+    const ovsena = recept('ovsena-kasa-preko-noci', [], { naziv: 'Ovsena', obroci: ['dorucak'] });
+    const v4 = { verzija: 4, recepti: [a], seed: { otisci: { a: otisak(a), [ovsena.id]: otisak(ovsena) } } };
+    expect(uskladi(migriraj(v4, [a, ovsena]), [a, ovsena]).stanje.recepti.map((x) => x.id)).toEqual(['a']);
   });
 });
