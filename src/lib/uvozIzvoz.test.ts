@@ -62,7 +62,9 @@ describe('izvoz i uvoz', () => {
   it('jasne poruke o grešci', () => {
     expect(() => procitajIzvoz('nije json')).toThrow(/nije ispravan JSON/);
     expect(() => procitajIzvoz('{"x":1}')).toThrow(/nema liste/);
-    expect(() => procitajIzvoz(JSON.stringify([{ ...a, kategorija: 'Riba' }]))).toThrow(/nepoznata kategorija „Riba“/);
+    expect(() => procitajIzvoz(JSON.stringify([{ ...a, kategorija: '' }]))).toThrow(/nema kategoriju/);
+    // Nova kategorija (npr. dodata u CMS-u) je dozvoljena.
+    expect(procitajIzvoz(JSON.stringify([{ ...a, kategorija: 'Dezerti' }]))[0].kategorija).toBe('Dezerti');
     expect(() =>
       procitajIzvoz(JSON.stringify([{ ...a, sastojci: [{ n: 'so', q: 1, u: 'šolja', k: 'zacini' }] }])),
     ).toThrow(/sastojak br\. 1 \(„so“\): nepoznata jedinica „šolja“/);

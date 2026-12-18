@@ -2,7 +2,8 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useKuvarica } from '../store/Kuvarica';
 import { KarticaRecepta } from '../components/KarticaRecepta';
-import { NAZIVI_OBROKA, OZNAKE, SVI_OBROCI, type Obrok } from '../lib/tipovi';
+import { NAZIVI_OBROKA, SVI_OBROCI, type Obrok } from '../lib/tipovi';
+import { OZNAKE } from '../kategorijeIOznake';
 import { sadrzi } from '../lib/tekst';
 import { zaObrok } from '../lib/plan';
 

@@ -66,13 +66,18 @@ Recepti koje vide svi su u folderu `recepti/`, jedan JSON fajl po receptu. Ime f
 Svaki recept ima polje **Obrok** (doručak, ručak, večera, može više). Recept bez tog polja važi za ručak i večeru.
 U nedeljnom planu se doručak uključuje prekidačem „Planiraj i doručak“.
 
+**Kategorije i oznake** se takođe uređuju u Pages CMS-u, u sekcijama *Kategorije* i *Oznake* (fajlovi u `kategorije/` i `oznake/`).
+Kategorija ima naziv, boju, sličicu (kad recept nema fotografiju) i redosled. Nova kategorija ili oznaka se odmah nudi u receptima.
+Oznake „Za poneti u staklenoj činiji“, „Čuva se 3+ dana“ i „Može da se zamrzne“ ne preimenuj, jer od njih zavise saveti u aplikaciji.
+Jedinice mere i odeljci prodavnice ostaju u kodu, jer od njih zavise sabiranje količina i oblici reči („1 kašika“, „2 kašike“).
+
 Kako aplikacija usklađuje recepte sa onima iz CMS-a:
 - **nov recept** se dodaje;
 - **izmenjen recept** se ažurira, ali samo ako ga na telefonu nisi menjala preko „Izmeni“. Lična napomena uvek ostaje;
 - **recept obrisan u CMS-u** nestaje, osim ako si ga na telefonu menjala;
 - **recept koji si obrisala na telefonu** se ne vraća. Vraća ga samo dugme „Vrati početne recepte“.
 
-Ako fajl recepta nije ispravan (npr. nepoznata kategorija), aplikacija ga preskoči i nastavi da radi. Greška se vidi u `npm test` i u konzoli pregledača.
+Ako fajl recepta nije ispravan (npr. nema sastojaka ni porcija), aplikacija ga preskoči i nastavi da radi. Greška se vidi u `npm test` i u konzoli pregledača.
 
 ## Gde se čuvaju podaci
 
@@ -98,6 +103,8 @@ Za prenos recepata na drugi telefon izvezi ih na jednom, pa uvezi na drugom.
 
 ```
 recepti/*.json         početni recepti (jedan fajl po receptu, uređuju se i preko Pages CMS-a)
+kategorije/*.json      kategorije (naziv, boja, sličica, redosled)
+oznake/*.json          oznake za recepte
 public/slike/          fotografije recepata
 .pages.yml             forma za Pages CMS
 wrangler.jsonc         objava na Cloudflare

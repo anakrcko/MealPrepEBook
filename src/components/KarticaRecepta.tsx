@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { NAZIVI_OBROKA, type Recept } from '../lib/tipovi';
 import { obrociRecepta } from '../lib/plan';
-import { BOJE_KATEGORIJA, Ilustracija } from './Ilustracija';
+import { bojeKategorije, Ilustracija } from './Ilustracija';
 import { IkonaLjudi, IkonaSat, IkonaFrizider } from './Ikone';
 import { danRec } from '../lib/mnozine';
 
@@ -11,7 +11,7 @@ export function putanjaSlike(s: string): string {
 }
 
 export function KarticaRecepta({ recept, dodatak }: { recept: Recept; dodatak?: React.ReactNode }) {
-  const b = BOJE_KATEGORIJA[recept.kategorija] ?? BOJE_KATEGORIJA.Ostalo;
+  const b = bojeKategorije(recept.kategorija);
   return (
     <article className="kartica kartica-recepta">
       <Link to={`/recept/${encodeURIComponent(recept.id)}`} className="kartica-link">

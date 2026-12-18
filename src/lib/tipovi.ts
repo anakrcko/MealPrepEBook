@@ -16,17 +16,15 @@ export const NAZIVI_ODELJAKA: Record<Odeljak, string> = {
   ostalo: 'Ostalo',
 };
 
-export const KATEGORIJE = ['Piletina', 'Mleveno meso', 'Svinjetina', 'Salate', 'Ostalo'] as const;
-export type Kategorija = (typeof KATEGORIJE)[number];
+/** Naziv kategorije; spisak kategorija je u folderu kategorije/ (vidi src/lib/kategorije.ts). */
+export type Kategorija = string;
 
 export const OZNAKA_STAKLO = 'Za poneti u staklenoj činiji';
 export const OZNAKA_CUVA = 'Čuva se 3+ dana';
 export const OZNAKA_ZAMRZAVA = 'Može da se zamrzne';
 
-export const OZNAKE = [
-  'Piletina', 'Mleveno meso', 'Svinjetina', 'Pirinač', 'Testenina',
-  OZNAKA_STAKLO, OZNAKA_CUVA, OZNAKA_ZAMRZAVA,
-] as const;
+/** Oznake od kojih zavisi logika aplikacije: uvek postoje, čak i ako se obrišu iz oznake/. */
+export const OBAVEZNE_OZNAKE = [OZNAKA_STAKLO, OZNAKA_CUVA, OZNAKA_ZAMRZAVA] as const;
 
 export type Sastojak = { n: string; q: number | null; u: Jedinica; k: Odeljak };
 

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useKuvarica } from '../store/Kuvarica';
-import { BOJE_KATEGORIJA, Ilustracija } from '../components/Ilustracija';
+import { bojeKategorije, Ilustracija } from '../components/Ilustracija';
 import { IkonaFrizider, IkonaLjudi, IkonaMinus, IkonaPlus, IkonaSat, IkonaSneg } from '../components/Ikone';
 import { Modal, Potvrda } from '../components/Modal';
 import { putanjaSlike } from '../components/KarticaRecepta';
@@ -60,7 +60,7 @@ export function ReceptStrana() {
   }
 
   const faktor = porcije / recept.porcije;
-  const b = BOJE_KATEGORIJA[recept.kategorija] ?? BOJE_KATEGORIJA.Ostalo;
+  const b = bojeKategorije(recept.kategorija);
   const zamrzava = recept.tags.includes(OZNAKA_ZAMRZAVA);
 
   const dodajUPlan = () => {

@@ -8,9 +8,10 @@ import { formatBroj, parsirajBroj } from '../lib/kolicine';
 import { normalizuj, napraviId } from '../lib/tekst';
 import { izvezi } from '../lib/uvozIzvoz';
 import {
-  JEDINICE, KATEGORIJE, NAZIVI_OBROKA, NAZIVI_ODELJAKA, ODELJCI, OZNAKE, SVI_OBROCI,
+  JEDINICE, NAZIVI_OBROKA, NAZIVI_ODELJAKA, ODELJCI, SVI_OBROCI,
   type Jedinica, type Kategorija, type Obrok, type Odeljak, type Recept,
 } from '../lib/tipovi';
+import { KATEGORIJE, OZNAKE } from '../kategorijeIOznake';
 import { obrociRecepta } from '../lib/plan';
 
 type RedSastojka = { kljuc: number; n: string; q: string; u: Jedinica; k: Odeljak };
@@ -26,7 +27,10 @@ export function FormaRecepta() {
   const { prikazi, element } = useObavestenje();
 
   const [naziv, setNaziv] = useState(postojeci?.naziv ?? '');
-  const [kategorija, setKategorija] = useState<Kategorija>(postojeci?.kategorija ?? 'Piletina');
+  const [kategorija, setKategorija] = useState<Kategorija>(postojeci?.kategorija ?? KATEGORIJE[0].naziv);
+  // Ako je kategorija recepta u međuvremenu obrisana, i dalje se nudi da se ne izgubi.
+  const naziviKategorija = KATEGORIJE.map((k) => k.naziv);
+  if (!naziviKategorija.includes(kategorija)) naziviKategorija.push(kategorija);
   const [tags, setTags] = useState<string[]>(postojeci?.tags ?? []);
   const [obroci, setObroci] = useState<Obrok[]>(postojeci ? obrociRecepta(postojeci) : ['rucak', 'vecera']);
   const [novaOznaka, setNovaOznaka] = useState('');
@@ -204,7 +208,7 @@ export function FormaRecepta() {
             <label className="polje">
               <span>Kategorija</span>
               <select value={kategorija} onChange={(e) => setKategorija(e.target.value as Kategorija)}>
-                {KATEGORIJE.map((k) => (
+                {naziviKategorija.map((k) => (
                   <option key={k}>{k}</option>
                 ))}
               </select>

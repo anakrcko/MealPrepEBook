@@ -1,5 +1,5 @@
 import type { Obrok, Recept, Sastojak } from './tipovi';
-import { JEDINICE, KATEGORIJE, ODELJCI, SVI_OBROCI } from './tipovi';
+import { JEDINICE, ODELJCI, SVI_OBROCI } from './tipovi';
 
 export const APP_ID = 'mealprep-kuvarica';
 export const VERZIJA_IZVOZA = 1;
@@ -28,8 +28,7 @@ export function validirajRecept(x: unknown, redni: number): Recept {
 
   if (!jeTekst(r.id) || !r.id.trim()) throw new Error(`${opis} nema polje „id“.`);
   if (!ime) throw new Error(`${opis} nema naziv.`);
-  if (!jeTekst(r.kategorija) || !(KATEGORIJE as readonly string[]).includes(r.kategorija))
-    throw new Error(`${opis}: nepoznata kategorija „${String(r.kategorija)}“. Dozvoljeno: ${KATEGORIJE.join(', ')}.`);
+  if (!jeTekst(r.kategorija) || !r.kategorija.trim()) throw new Error(`${opis} nema kategoriju.`);
   for (const polje of ['porcije', 'vreme', 'dana'] as const) {
     if (!jeBroj(r[polje]) || (r[polje] as number) < 0)
       throw new Error(`${opis}: polje „${polje}“ mora biti broj.`);
@@ -62,7 +61,7 @@ export function validirajRecept(x: unknown, redni: number): Recept {
   return {
     id: r.id.trim(),
     naziv: ime,
-    kategorija: r.kategorija as Recept['kategorija'],
+    kategorija: r.kategorija.trim(),
     tags: (r.tags as string[] | undefined) ?? [],
     porcije: r.porcije as number,
     vreme: r.vreme as number,
@@ -88,6 +87,7 @@ export function pripremiIzFajla(sirovo: unknown, id: string, redni: number): Rec
   if (!sirovo || typeof sirovo !== 'object') throw new Error(`Fajl „${id}“ nije ispravan recept.`);
   const r = { ...(sirovo as Record<string, unknown>) };
   r.id = id;
+  if (!jeTekst(r.kategorija) || !r.kategorija.trim()) r.kategorija = 'Ostalo';
   r.tags = Array.isArray(r.tags) ? r.tags.filter(jeTekst) : [];
   r.obroci = Array.isArray(r.obroci) ? r.obroci.filter((o) => (SVI_OBROCI as readonly unknown[]).includes(o)) : undefined;
   r.koraci = Array.isArray(r.koraci) ? r.koraci.filter((k) => jeTekst(k) && k.trim()) : [];

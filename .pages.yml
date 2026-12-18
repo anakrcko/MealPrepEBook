@@ -35,11 +35,14 @@ content:
 
       - name: kategorija
         label: Kategorija
-        type: select
+        type: reference
         required: true
-        default: Piletina
+        description: 'Nova kategorija se dodaje u sekciji „Kategorije“.'
         options:
-          values: [Piletina, Mleveno meso, Svinjetina, Salate, Ostalo]
+          collection: kategorije
+          value: '{fields.naziv}'
+          label: '{fields.naziv}'
+          search: naziv
 
       - name: obroci
         label: Obrok
@@ -56,18 +59,14 @@ content:
 
       - name: tags
         label: Oznake
-        type: select
+        type: reference
+        description: 'Nova oznaka se dodaje u sekciji „Oznake“.'
         options:
+          collection: oznake
           multiple: true
-          values:
-            - Piletina
-            - Mleveno meso
-            - Svinjetina
-            - Pirinač
-            - Testenina
-            - Za poneti u staklenoj činiji
-            - Čuva se 3+ dana
-            - Može da se zamrzne
+          value: '{fields.naziv}'
+          label: '{fields.naziv}'
+          search: naziv
 
       - name: porcije
         label: Porcije
@@ -167,3 +166,78 @@ content:
       - name: napomena
         label: Napomena
         type: text
+
+  - name: kategorije
+    label: Kategorije
+    type: collection
+    path: kategorije
+    format: json
+    filename: '{naziv}.json'
+    view:
+      fields: [naziv, boja, redosled]
+      primary: naziv
+      default:
+        sort: redosled
+        order: asc
+    fields:
+      - name: naziv
+        label: Naziv
+        type: string
+        required: true
+        description: 'Ako promeniš naziv, recepti sa starim nazivom ostaju u staroj kategoriji dok im je ne promeniš.'
+      - name: boja
+        label: Boja
+        type: select
+        required: true
+        default: ljubicasta
+        options:
+          values:
+            - { value: zlatna, label: Zlatna }
+            - { value: crvena, label: Crvena }
+            - { value: roze, label: Roze }
+            - { value: plava, label: Plava }
+            - { value: zelena, label: Zelena }
+            - { value: narandzasta, label: Narandžasta }
+            - { value: braon, label: Braon }
+            - { value: ljubicasta, label: Ljubičasta }
+      - name: slicica
+        label: Sličica (kad recept nema fotografiju)
+        type: select
+        required: true
+        default: posuda
+        options:
+          values:
+            - { value: piletina, label: Batak }
+            - { value: meso, label: Ćufte u činiji }
+            - { value: svinjetina, label: Šnicla }
+            - { value: riba, label: Riba }
+            - { value: salata, label: Salata }
+            - { value: posuda, label: Posuda }
+      - name: redosled
+        label: Redosled
+        type: number
+        default: 50
+        description: 'Manji broj ide ranije u spisku.'
+
+  - name: oznake
+    label: Oznake
+    type: collection
+    path: oznake
+    format: json
+    filename: '{naziv}.json'
+    view:
+      fields: [naziv, redosled]
+      primary: naziv
+      default:
+        sort: redosled
+        order: asc
+    fields:
+      - name: naziv
+        label: Naziv
+        type: string
+        required: true
+        description: 'Ne menjaj nazive „Za poneti u staklenoj činiji“, „Čuva se 3+ dana“ i „Može da se zamrzne“: od njih zavise saveti u aplikaciji.'
+      - name: redosled
+        label: Redosled
+        type: number
+        default: 50
