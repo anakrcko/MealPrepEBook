@@ -1,0 +1,31 @@
+{
+  "naziv": "Pečenje u rerni (mekano, “na kašiku”)",
+  "kategorija": "Svinjetina",
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "tags": [
+    "Svinjetina"
+  ],
+  "porcije": 4,
+  "vreme": 90,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "Svinjetina",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "krompir",
+      "q": 500,
+      "u": "g",
+      "k": "povrce"
+    }
+  ],
+  "koraci": [
+    "1. U vatrostalnu posudu stavi sloj luka (isečenog na rebarca).\n2. Snicle iseci na kocke, posoli, pobiberi, stavi preko luka.\n3. Dodaj batat i mladi krompir (isečene na krupnije kocke ili kolutove).\n4. Prelij sa malo ulja, začini (biber, beli luk u prahu, majčina dušica ili ruzmarin).\n5. Nalij sa pola čaše vode, pokrij folijom i peci na 180°C oko 45–60 min.\n6. Pred kraj otkrij i prelij pavlakom za kuvanje, pa zapeci još 10 minuta da se zgusne i uhvati lepa korica."
+  ]
+}
