@@ -1,0 +1,52 @@
+{
+  "naziv": "Fasirane pljeskavice",
+  "kategorija": "Mleveno meso",
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 60,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "mleveno meso",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "jaja",
+      "q": 1,
+      "u": "kom",
+      "k": "ostalo"
+    },
+    {
+      "n": "brašno",
+      "q": 1,
+      "u": "kašika",
+      "k": "zacini"
+    },
+    {
+      "n": "prašak za pecivo",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    },
+    {
+      "n": "crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "beli luk u prahu",
+      "u": "po ukusu",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "Luk sitno iseckati, mleveno meso staviti u dublji sud, dodati ostale sastojke, sve sjediniti i ostaviti u frižideru na pola sata (poželjno), po potrebi dodati malo brašna.\nSmesu vaditi kašikom i pržiti u tiganju, na ulju sa obe strane dok ne porumeni.\nPrijatno!"
+  ],
+  "tags": []
+}
