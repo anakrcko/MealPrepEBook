@@ -1,0 +1,62 @@
+{
+  "naziv": "Burgeri",
+  "kategorija": "Mleveno meso",
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 2,
+  "vreme": 30,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "junece pljeskavice",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "burger buns",
+      "q": 4,
+      "u": "kom",
+      "k": "ostalo"
+    },
+    {
+      "n": "iceberg",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "cedar",
+      "q": 4,
+      "u": "kom",
+      "k": "mlecno"
+    },
+    {
+      "n": "burger sos",
+      "q": 4,
+      "u": "kašika",
+      "k": "konzerve"
+    },
+    {
+      "n": "ljubicasti luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "slanina",
+      "q": 8,
+      "u": "kom",
+      "k": "meso"
+    }
+  ],
+  "koraci": [
+    "ispeci pljeskavice i slaninu",
+    "prepeci hleb",
+    "namazati burger sos",
+    "poredjati sve"
+  ],
+  "tags": []
+}
