@@ -13,31 +13,31 @@
   "dana": 3,
   "sastojci": [
     {
-      "n": "Svinjetina",
+      "n": "svinjetina",
       "q": 500,
       "u": "g",
       "k": "meso"
     },
     {
-      "n": "Krompir",
+      "n": "krompir",
       "q": 500,
       "u": "g",
       "k": "povrce"
     },
     {
-      "n": "Batat",
+      "n": "batat",
       "q": 2,
       "u": "kom",
       "k": "povrce"
     },
     {
-      "n": "Crni luk",
+      "n": "crni luk",
       "q": 1,
       "u": "kom",
       "k": "povrce"
     },
     {
-      "n": "Pavlaka za kuvanje",
+      "n": "pavlaka za kuvanje",
       "q": 500,
       "u": "ml",
       "k": "mlecno"
