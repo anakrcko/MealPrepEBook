@@ -1,0 +1,59 @@
+{
+  "naziv": "Kuvani kupus sa svinjetinom",
+  "kategorija": "Svinjetina",
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 30,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "kupus",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "svinjetina",
+      "q": 500,
+      "u": "g",
+      "k": "meso"
+    },
+    {
+      "n": "pelat ",
+      "q": 500,
+      "u": "ml",
+      "k": "konzerve"
+    },
+    {
+      "n": "sargarepa",
+      "q": 3,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "beli luk",
+      "q": 1,
+      "u": "čen",
+      "k": "povrce"
+    },
+    {
+      "n": "lovorov list",
+      "q": 3,
+      "u": "kom",
+      "k": "zacini"
+    },
+    {
+      "n": "aleva paprika",
+      "q": 1,
+      "u": "kašičica",
+      "k": "zacini"
+    }
+  ],
+  "koraci": [
+    "1. iseckati kupus, povrce i meso"
+  ],
+  "tags": []
+}
