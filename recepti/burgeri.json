@@ -50,10 +50,16 @@
       "q": 8,
       "u": "kom",
       "k": "meso"
+    },
+    {
+      "n": "pomfrit",
+      "u": "g",
+      "k": "ostalo"
     }
   ],
   "koraci": [
     "ispeci pljeskavice i slaninu",
+    "isprziti pomfrit",
     "prepeci hleb",
     "namazati burger sos",
     "poredjati sve"
