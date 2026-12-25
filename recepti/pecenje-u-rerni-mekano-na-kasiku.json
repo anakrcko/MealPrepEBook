@@ -19,13 +19,37 @@
       "k": "meso"
     },
     {
-      "n": "krompir",
+      "n": "Krompir",
       "q": 500,
       "u": "g",
       "k": "povrce"
+    },
+    {
+      "n": "Batat",
+      "q": 2,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "Crni luk",
+      "q": 1,
+      "u": "kom",
+      "k": "povrce"
+    },
+    {
+      "n": "Pavlaka za kuvanje",
+      "q": 500,
+      "u": "ml",
+      "k": "mlecno"
     }
   ],
   "koraci": [
-    "1. U vatrostalnu posudu stavi sloj luka (isečenog na rebarca).\n2. Snicle iseci na kocke, posoli, pobiberi, stavi preko luka.\n3. Dodaj batat i mladi krompir (isečene na krupnije kocke ili kolutove).\n4. Prelij sa malo ulja, začini (biber, beli luk u prahu, majčina dušica ili ruzmarin).\n5. Nalij sa pola čaše vode, pokrij folijom i peci na 180°C oko 45–60 min.\n6. Pred kraj otkrij i prelij pavlakom za kuvanje, pa zapeci još 10 minuta da se zgusne i uhvati lepa korica."
-  ]
+    "1. U vatrostalnu posudu stavi sloj luka (isečenog na rebarca).",
+    "2. Snicle iseci na kocke, posoli, pobiberi, stavi preko luka.\n",
+    "3. Dodaj batat i mladi krompir (isečene na krupnije kocke ili kolutove).\n",
+    "4. Prelij sa malo ulja, začini (biber, beli luk u prahu, ruzmarin).\n",
+    "5. Nalij sa pola čaše vode, pokrij folijom i peci na 180°C oko 45–60 min.\n",
+    "6. Pred kraj otkrij i prelij pavlakom za kuvanje, pa zapeci još 10 minuta da se zgusne i uhvati lepa korica."
+  ],
+  "fazaStart": "Oljustiti krompir i iseckati ga, kao i luk i meso"
 }
