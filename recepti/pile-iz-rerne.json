@@ -1,0 +1,29 @@
+{
+  "naziv": "Pile iz rerne",
+  "kategorija": "Piletina",
+  "obroci": [
+    "rucak",
+    "vecera"
+  ],
+  "porcije": 4,
+  "vreme": 90,
+  "dana": 3,
+  "sastojci": [
+    {
+      "n": "piletina",
+      "q": 1,
+      "u": "kom",
+      "k": "meso"
+    },
+    {
+      "n": "krompir",
+      "q": 200,
+      "u": "g",
+      "k": "povrce"
+    }
+  ],
+  "koraci": [
+    "pile..."
+  ],
+  "tags": []
+}
